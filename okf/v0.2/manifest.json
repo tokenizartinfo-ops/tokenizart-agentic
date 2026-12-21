@@ -1,63 +1,63 @@
 {
-  "bundle_sha256": "b2441e4ced191e431edbd40832759d6702c308d3cb0756eaf8c629e647344500",
+  "bundle_sha256": "e65456547fd40a60f798c71f2004109d9cb36fe95e0c5c90cbf97e328caf7211",
   "files": [
     {
       "path": "index.md",
-      "sha256": "947fdb9302894c4f9145dc3de166d284e58e00431c794bfcfd9faa4513fe9efd",
+      "sha256": "672473edbad55240e40677a76054ba7f1247afe0a8e2ec572958a1f7bfc935f3",
       "type": "index"
     },
     {
       "path": "03-Atelier/Actions/Carga-de-Obra.md",
-      "sha256": "0230678643ec6289c2ce52159c6a92fb594d84c296bd57455e5d2839047d5fce",
-      "source_sha256": "273e8ae5387a12e11e7b5de797e07e7ee96c3d7d388550ca6b7f000bd4d18433",
+      "sha256": "3621193a9e3258400be25b16bf5e437de63c84d7db75a0257a6e3f3219bf0d2e",
+      "source_sha256": "63e97040b2daf9dd4fb466db430b6e4744b651826623025c88824cee4e3edbdf",
       "type": "concept"
     },
     {
       "path": "03-Atelier/Actions/Certify.md",
-      "sha256": "1428608d8c7b57b0f86e696e16bd3e849ced07f5b6c473f3a6ecb0624029bd64",
-      "source_sha256": "ef8f917488718609ab278de9a73da8077775f5c1b0f592cc6c2aed583ac0b6a6",
+      "sha256": "451393693a2f11504b83e792d6583bebffc47dc267a568ea480c568150979255",
+      "source_sha256": "ed61ea3fd6351fe212aa3507dc2a327478cd90f4d76b4996ed9eb4c31811cbc1",
       "type": "concept"
     },
     {
       "path": "03-Atelier/Actions/Mint.md",
-      "sha256": "a7f13aeb79c9a278a48b81c01e760860f64241891bc431131e659aedfb9d14a9",
-      "source_sha256": "d14d869490defb536cd6e068b447e444725eba684e29a457b8ceecff6d762ff8",
+      "sha256": "66f2b18bf047c733a3d3debb248074a421d57bccefa68fd3c4643903f0c79b45",
+      "source_sha256": "6207c64f0edaddc99d4a741c2a31ff86adbc259b0fc94c5caac85906b55e5415",
       "type": "concept"
     },
     {
       "path": "03-Atelier/Actions/Venta-y-Transferencia.md",
-      "sha256": "4dc8ed78685625f6e712964f1fb32351bb6b34515df2ef0576db912d2d38a2ca",
-      "source_sha256": "407184622406308e438f6e7aca85557f926140379413cd44654deab31596cdf9",
+      "sha256": "74987cb7d620f42ee89ae0dc0ba5ae524136ffc797a97de4b4174954554fa6cb",
+      "source_sha256": "b69ea16220aa51cb7e81e0b513933f16d9849f936d860fac79cdb4cbba9e3edd",
       "type": "concept"
     },
     {
       "path": "03-Atelier/Actions/Vinculacion-Chip-NFC.md",
-      "sha256": "9ffa5995ae89eccdba333a796284a3ecab56605549ff5a812ffe504db6e8a06f",
-      "source_sha256": "32e448f96a689ab796b2c2ec828965e5793ff91a8c0032251656f50ec35a76db",
+      "sha256": "6a01705820bfab8deb6022dd36cf8ec058baa39b93d3ff0aaac962d15bc814f7",
+      "source_sha256": "218e37a2180170bfe73dd9523cfbd96049f1f39a405cbac0c68a5160b6f1fdfb",
       "type": "concept"
     },
     {
       "path": "03-Atelier/Micro-Steps/Certify-Micro-Steps.md",
-      "sha256": "3a39e9e0de1905edab7f32b20f94676b388019b795b7c8cca49860e69bee92e7",
-      "source_sha256": "4e4ce1a71d66364e4719bd1e579d223d116f879ea22ca82e961ed4b91ef5dbe7",
+      "sha256": "6edaff1776f44e1cdbebbc17e74729f603968dd16d9079a8ad50fe3e5ff008a4",
+      "source_sha256": "7f0ca858427aebecc569847bc53c8f2e9a6be14fe5de4654c538cb8469e13da1",
       "type": "concept"
     },
     {
       "path": "03-Atelier/Micro-Steps/Mint-Micro-Steps.md",
-      "sha256": "3548a1f0540bf3a64d39e97ffc1e647c8d2773816c13d85ee0d6413f7357890d",
-      "source_sha256": "d10f553d68870d9b0d534458afbd00a7f780f1e28708e723d6704da1f9d7c786",
+      "sha256": "c3efa51ef70f4cd36e309d2ba7ed173d48928ef1318cf3cbe6a5480e3bd41cb3",
+      "source_sha256": "841887973a253c1465a75291b54382163e5448851a0fe505d7a3eaa65cc850a9",
       "type": "concept"
     },
     {
       "path": "03-Atelier/Micro-Steps/Venta-y-Transferencia-Micro-Steps.md",
-      "sha256": "92d971ce452ab73b8bfedc7bbc51c9a028eba29926a60990920dc7e43596ca19",
-      "source_sha256": "e2de056fd6c4267f7987d9e7b548cfcefb93e91c0dde75f8b4fe120d5b72aaf7",
+      "sha256": "793010b44558fb5384c864764eb68ce4f49f651ea6311edbcaf77ea9e17fa31f",
+      "source_sha256": "0eb3b48d5cfd0affcd2a24132f61d9a50d6178b50c1ceb7e6f367874893ee440",
       "type": "concept"
     },
     {
       "path": "03-Atelier/Micro-Steps/Vinculacion-Chip-NFC-Micro-Steps.md",
-      "sha256": "01ac3d93e43b5c75421d348aa9b128bf9b37e02df2e1c60e5452339ca1281d2f",
-      "source_sha256": "4e76315a6718faa52162ac8bb28f47e1394fb3a42894640d5d5ecef81a7a84b9",
+      "sha256": "7c75fe0e207a2cb72573ac63b6a337efbf1757e74fc8310ed74d468c84e684e2",
+      "source_sha256": "809eca9d974d439df6344dbedde5f35be0e5ac4fa03b32d7a0ab40e0abd3d7c0",
       "type": "concept"
     },
     {
@@ -68,26 +68,26 @@
     },
     {
       "path": "03-Atelier/User-Manuals/Manual-Certify.md",
-      "sha256": "0310e6343397ee8a6cecc14a7736c54a40083ea30216902fbbeab55cf3a86c1c",
-      "source_sha256": "5c0f312b3d60191b3dacaa09d4307374dd5fc662d7116cd91a9f2b5197278cde",
+      "sha256": "2b1f443db8aeacc73dfbb43c6d3b37cadeaf7977341bb41c06e74e38a8c7dfb5",
+      "source_sha256": "9d384c66d2b7dab11c0c345110d362a2afa745731ca826ee73033a0340dbfaa2",
       "type": "concept"
     },
     {
       "path": "03-Atelier/User-Manuals/Manual-Chip-NFC.md",
-      "sha256": "1fa126b8d475b793e9064ace949634af7aed7378400439b4c3a6b1045803954b",
-      "source_sha256": "2f3985c3a17195e1f132ecbacade64ab18f13b2c9e16ddda866d55db1795ac44",
+      "sha256": "086f75405124241aee276bc13927ff2b90c83eb8c0450dbaa21a79b440e369d8",
+      "source_sha256": "bb923ba30cffa6decde7144ddffc1d0489ff76c3fd0cedc9d1e664e783573257",
       "type": "concept"
     },
     {
       "path": "03-Atelier/User-Manuals/Manual-Mint.md",
-      "sha256": "f7fd8abc301ea178628519c7cdad9367f344d17cca39a3a10e5422a3212bcc1d",
-      "source_sha256": "447f280b247e4e4edf19fa07ce24b196d74ea48c4c160b67f30cef8a07ee0777",
+      "sha256": "e14ee5800063a4e50b95a17deefb2611025550abf318ee1f2da5c7a67fde4320",
+      "source_sha256": "ae84f30f172b650d6b0f4710acbfa4c3a779ff05e56352386ec926f4ec105378",
       "type": "concept"
     },
     {
       "path": "03-Atelier/User-Manuals/Manual-Transfer.md",
-      "sha256": "b681d73b62b413edc1802cebbe4f3f1fc5eed1b9f591e7ecf1bbedb0158335b9",
-      "source_sha256": "9ca2264a27979b63a84927e01a9302f1ae417d6e34396b422b332801784cd245",
+      "sha256": "3f5a8f1bfb29f2a45686dc9c573652ab43493f2ec665b410091baf4583e3c5d6",
+      "source_sha256": "7ed1bc12497623f397584c7772c3f53bcdaa4b166235d78d949e84e74b99db30",
       "type": "concept"
     },
     {
@@ -173,13 +173,67 @@
       "sha256": "8219af2f188d4cd34686242f98c6b333560bbd66b7060fe0b1feaa555b0639d1",
       "source_sha256": "388efafccea3362aabd1aa56d98816faedf40e19db9ce153517e79e764594f5d",
       "type": "concept"
+    },
+    {
+      "path": "03-Atelier/Micro-Steps/Atelier-account.md",
+      "type": "concept",
+      "source_sha256": "5dbf585c520bafb0585a7536caa0c14ed38d1b9700fcb6bc221373646ac45997",
+      "sha256": "95beedfe901450066be08aa3679fb84001c6e322b0c02914d6efcb11c05f374a"
+    },
+    {
+      "path": "03-Atelier/Micro-Steps/Atelier-batch.md",
+      "type": "concept",
+      "source_sha256": "55f7f7e6e7e6e7784cdc4cd8f6030ae5713f4a54df5b1218919fbf0142d7121e",
+      "sha256": "051d56fe3238d0230b0cbf0b650318dd6a2646a21c5c0dc20200b9fd3349d6b0"
+    },
+    {
+      "path": "03-Atelier/Micro-Steps/Atelier-collections.md",
+      "type": "concept",
+      "source_sha256": "22a44352c05da29287152d473897fa2ed9297503a02fa78b7ed2f2b704aab1f5",
+      "sha256": "7ee6bc8d3b94716e7e98bb813beba9e6ec9f3b08b6b3ae2e4877254de053cf59"
+    },
+    {
+      "path": "03-Atelier/Micro-Steps/Atelier-escrow.md",
+      "type": "concept",
+      "source_sha256": "5cae4d393190dd6635f2936affe0b513b07e4113e99fcbeca2087c99113a50e6",
+      "sha256": "4621ab96c81f50c1dae03dca50961d6cc80fa03ca12251dac9c4c23326d90886"
+    },
+    {
+      "path": "03-Atelier/Micro-Steps/Atelier-help.md",
+      "type": "concept",
+      "source_sha256": "0aa662f08d2249fddc8461d17db9ba1dcb9060d70248cada42af3752703e7bdb",
+      "sha256": "7cd45c4df5fbf1f7ddf61f3e45f26eb0b4bbfa81a4a528238b25c8cec4cfbefa"
+    },
+    {
+      "path": "03-Atelier/Micro-Steps/Atelier-manage.md",
+      "type": "concept",
+      "source_sha256": "b409f9b2582041e5ba1df5bcdae21d47d2ff1b65f0a2fb0c644970ce4039fc5c",
+      "sha256": "e40583c47d455d7debd4bb0ef1fd764e4fa0b4714ebbdca845c9dee7978c896e"
+    },
+    {
+      "path": "03-Atelier/Micro-Steps/Atelier-sharing.md",
+      "type": "concept",
+      "source_sha256": "40bf5d118860f582d9bfc2ff3ebdf2733cbbfdd6979fbb4ccb97a9d7559634e4",
+      "sha256": "a40d341bc579fe99f5d0599b21195305792fd6ecf09e0e692180e949a0d961c3"
+    },
+    {
+      "path": "03-Atelier/Micro-Steps/Atelier-studio.md",
+      "type": "concept",
+      "source_sha256": "3645b382d57791196cd2a5e892468bc81d1a741166990ed64a4690908abb1eec",
+      "sha256": "bf6b87cbadc368d934dad2893729bc18f58afdbdc58ba555de30ded8159bcca9"
+    },
+    {
+      "path": "03-Atelier/Micro-Steps/Atelier-wallet.md",
+      "type": "concept",
+      "source_sha256": "f4063de9b8dc74f78ea5bed6d0f83e75a1428da3e1a2ba834c7f7ee09c12e06a",
+      "sha256": "d0e92b9771c7ae10c85fd6b96e94815172d04b5ea127621ffa275700541a698b"
     }
   ],
-  "generator": "tokenizart-hermes/0.1.0",
+  "generator": "tokenizart-hermes/0.1.0 + tokenizart-manual-export/2.0",
   "okf_version": "0.2",
   "policy": "level5_verified_embed_v1",
   "summary": {
-    "concepts": 28,
+    "concepts": 37,
     "excluded": 26
   }
 }

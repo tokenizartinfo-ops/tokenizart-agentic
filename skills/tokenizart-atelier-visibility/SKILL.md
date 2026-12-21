@@ -1,6 +1,6 @@
 ---
 name: tokenizart-atelier-visibility
-description: Use when Explain owner-controlled Gallery visibility, public versus private evidence and what a public agent may observe without changing Atelier privacy settings.
+description: Use when a visitor needs help to explain owner-controlled Gallery visibility, public versus private evidence and what a public agent may observe without changing Atelier privacy settings.
 ---
 
 # Visibility and public Gallery
@@ -14,6 +14,14 @@ An agent may explain that Gallery visibility is owner-controlled and that per-Ce
 Sources: [public Tokenizart/Atelier guide](https://tokenizart.com/es/tokenizart-y-atelier-guia-publica-y-descubrimiento-agentico/), [Gallery traceability skill](https://github.com/tokenizartinfo-ops/tokenizart-agentic/blob/main/skills/tokenizart-gallery-traceability/SKILL.md), [public Atelier Demo repository](https://github.com/tokenizartinfo-ops/tokenizart-atelier-demo) for synthetic practice only.
 
 No current-button instructions are asserted here. A real privacy change requires the authenticated owner's deliberate action and result check.
+
+## Current guidance
+
+Choose the language before selecting a step. Open the matching manual link in the response. Keep account data and signatures in Atelier.
+
+- Sharing and privacy · [Español](https://tokenizart-biblioteca.tokenizart-info.workers.dev/atelier/manual/#ch-sharing) · [English](https://tokenizart-biblioteca.tokenizart-info.workers.dev/en/atelier/manual/#ch-sharing) · [Português (Brasil)](https://tokenizart-biblioteca.tokenizart-info.workers.dev/pt-br/atelier/manual/#ch-sharing)
+
+[Read steps by task](https://tokenizart-biblioteca.tokenizart-info.workers.dev/agent-guides/index.json)
 
 Never execute Mint, Certify, transfers, voucher changes, privacy changes,
 NFC binding, uploads or wallet signing.

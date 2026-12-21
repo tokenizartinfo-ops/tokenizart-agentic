@@ -35,6 +35,16 @@ const REQUIRED_SKILLS = [
   "skills/tokenizart-atelier-nfc/SKILL.md",
   "skills/tokenizart-atelier-transfer/SKILL.md",
   "skills/tokenizart-atelier-visibility/SKILL.md",
+  "skills/tokenizart-atelier-evidence-layers/SKILL.md",
+  "skills/tokenizart-atelier-museum-inventory/SKILL.md",
+  "skills/tokenizart-atelier-batch-exhibition/SKILL.md",
+  "skills/tokenizart-atelier-certificate-studio/SKILL.md",
+  "skills/tokenizart-atelier-curate-3d/SKILL.md",
+  "skills/tokenizart-atelier-escrow-agreement/SKILL.md",
+  "skills/tokenizart-atelier-share-export/SKILL.md",
+  "skills/tokenizart-atelier-patronage/SKILL.md",
+  "skills/tokenizart-atelier-device-signing/SKILL.md",
+  "skills/tokenizart-atelier-nfc-mobile/SKILL.md",
 ];
 
 const IGNORED_DIRECTORIES = new Set([".git", "node_modules"]);

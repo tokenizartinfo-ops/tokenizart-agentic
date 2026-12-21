@@ -1,6 +1,6 @@
 ---
 name: tokenizart-atelier-mint
-description: Use when Explain single and batch Mint in Atelier, required review and vouchers, the user's wallet confirmation and how to distinguish pending from completed results.
+description: Use when a visitor needs help to explain single and batch Mint in Atelier, required review and vouchers, the user's wallet confirmation and how to distinguish pending from completed results.
 ---
 
 # Mint in Atelier
@@ -17,9 +17,17 @@ Access: Nivel 5 explanation. The real action and artwork are authenticated. Mode
 
 Mint creates a Tokenizart ERC-721 Token ID and a metadata reference; preparation alone does not. ERC-4337 and sponsorship can simplify network handling, but a voucher remains a separate product requirement.
 
-Sources: [Mint action](https://github.com/tokenizartinfo-ops/tokenizart-agentic/blob/main/okf/v0.2/03-Atelier/Actions/Mint.md), [Mint microsteps](https://github.com/tokenizartinfo-ops/tokenizart-agentic/blob/main/okf/v0.2/03-Atelier/Micro-Steps/Mint-Micro-Steps.md), [public manual, pages 68–70](https://tokenizart.com/wp-content/uploads/2024/04/Atelier-Manual-del-Usuario-1.pdf#page=68), [official Shop](https://tokenizart.com/es/shop/).
+Sources: [Mint action](https://github.com/tokenizartinfo-ops/tokenizart-agentic/blob/main/okf/v0.2/03-Atelier/Actions/Mint.md), [Mint microsteps](https://github.com/tokenizartinfo-ops/tokenizart-agentic/blob/main/okf/v0.2/03-Atelier/Micro-Steps/Mint-Micro-Steps.md), [current visual guide](https://tokenizart-biblioteca.tokenizart-info.workers.dev/en/atelier/manual/#ch-mint), [official Shop](https://tokenizart.com/es/shop/).
 
 The sources verify the general flow, not every current button label, voucher balance or status of a particular artwork. This skill has no Mint tool.
+
+## Current guidance
+
+Choose the language before selecting a step. Open the matching manual link in the response. Keep account data and signatures in Atelier.
+
+- Mint and digital identity · [Español](https://tokenizart-biblioteca.tokenizart-info.workers.dev/atelier/manual/#ch-mint) · [English](https://tokenizart-biblioteca.tokenizart-info.workers.dev/en/atelier/manual/#ch-mint) · [Português (Brasil)](https://tokenizart-biblioteca.tokenizart-info.workers.dev/pt-br/atelier/manual/#ch-mint)
+
+[Read steps by task](https://tokenizart-biblioteca.tokenizart-info.workers.dev/agent-guides/index.json)
 
 Never execute Mint, Certify, transfers, voucher changes, privacy changes,
 NFC binding, uploads or wallet signing.

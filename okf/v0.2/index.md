@@ -6,7 +6,19 @@ okf_version: "0.2"
 
 Derived, read-only Level 5 verified knowledge for humans and agents.
 
+[Guías por tarea · ES · EN · PT-BR](https://tokenizart-biblioteca.tokenizart-info.workers.dev/agent-guides/index.json)
+
 ## 03-Atelier
+
+* [Cuenta y acceso](03-Atelier/Micro-Steps/Atelier-account.md)
+* [Certify por lote](03-Atelier/Micro-Steps/Atelier-batch.md)
+* [Mis colecciones y sala 3D](03-Atelier/Micro-Steps/Atelier-collections.md)
+* [Escrow y custodia temporal](03-Atelier/Micro-Steps/Atelier-escrow.md)
+* [Ayuda y permisos de lectura](03-Atelier/Micro-Steps/Atelier-help.md)
+* [Gestores y obras gestionadas](03-Atelier/Micro-Steps/Atelier-manage.md)
+* [Compartir y cuidar la privacidad](03-Atelier/Micro-Steps/Atelier-sharing.md)
+* [Estudio de certificados](03-Atelier/Micro-Steps/Atelier-studio.md)
+* [Wallet, Passkey y recuperación](03-Atelier/Micro-Steps/Atelier-wallet.md)
 
 * [Carga de Obra](03-Atelier/Actions/Carga-de-Obra.md)
 * [Certify](03-Atelier/Actions/Certify.md)

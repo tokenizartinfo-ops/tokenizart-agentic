@@ -5,70 +5,73 @@ resource: "urn:tokenizart:knowledge:03-Atelier/Micro-Steps/Vinculacion-Chip-NFC-
 tags:
   - "tokenizart"
 status: stable
-generated: { by: tokenizart-hermes/0.1.0, at: 2026-06-14T00:00:00Z }
-verified: { by: process:tokenizart-curation, at: 2026-06-14T00:00:00Z }
+generated: { by: tokenizart-manual-export/2.0, at: 2026-12-21T00:00:00Z }
+verified: { by: process:tokenizart-curation, at: 2026-12-21T00:00:00Z }
 sources:
-  - id: tokenizart-canonical-note
-    resource: "tokenizart-brain/03-Atelier/Micro-Steps/Vinculacion-Chip-NFC-Micro-Steps.md"
+  - id: atelier-interactive
+    resource: "https://tokenizart-biblioteca.tokenizart-info.workers.dev/atelier/manual/#ch-nfc"
     title: "Vinculacion Chip NFC Micro-Steps"
     author: team:tokenizart
-    last_modified: 2026-06-14
-  - id: original-public-source
-    resource: "https://tokenizart.com/wp-content/uploads/2024/04/Atelier-Manual-del-Usuario-1.pdf"
-    title: "Original public source"
-    last_modified: 2026-06-14
-source-sha256: 4e76315a6718faa52162ac8bb28f47e1394fb3a42894640d5d5ecef81a7a84b9
+    last_modified: 2026-12-21
+source-sha256: 809eca9d974d439df6344dbedde5f35be0e5ac4fa03b32d7a0ab40e0abd3d7c0
 ---
 
-# Vinculacion Chip NFC Micro-Steps
+# Del chip a la historia de la obra
 
-Micro-pasos derivados de [Vinculacion-Chip-NFC](../Actions/Vinculacion-Chip-NFC.md) y [Manual-Chip-NFC](../User-Manuals/Manual-Chip-NFC.md).
+La app lee el chip. Si ya está vinculado, muestra la pieza. Si es compatible y está disponible, cotejá la solicitud y la obra antes de vincular. Si no es reconocido, detenete. El certificador completa la vinculación desde la web. Una lectura por sí sola no autentica el objeto.
 
-## Solicitud desde web
+[Español](https://tokenizart-biblioteca.tokenizart-info.workers.dev/atelier/manual/#ch-nfc) · [English](https://tokenizart-biblioteca.tokenizart-info.workers.dev/en/atelier/manual/#ch-nfc) · [Português (Brasil)](https://tokenizart-biblioteca.tokenizart-info.workers.dev/pt-br/atelier/manual/#ch-nfc)
 
-| step_id | actor | screen_ref | image_ref | user_action | required_input | expected_result | review_status |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| chip.01 | owner | Administracion > Obras Propias | `atelier-manual-p074.png` | Seleccionar obra minteada a vincular | Obra minteada | Detalle de obra abierto | verified_general_flow |
-| chip.02 | owner | Detalle obra | `atelier-manual-p074.png` | Presionar `Certificar` | Obra minteada | Modal `Certificar Obra` abierto | verified_general_flow |
-| chip.03 | owner | Certificar Obra | `atelier-manual-p075.png` | Seleccionar certificador | Certificador agendado o owner | Certificador asociado a solicitud | verified_general_flow |
-| chip.04 | owner | Certificar Obra | `atelier-manual-p075.png` | Seleccionar tipo `Vinculacion NFC` | Tipo disponible | Solicitud configurada como vinculacion NFC | verified_general_flow |
-| chip.05 | owner | Confirmacion solicitud | `atelier-manual-p075.png` | Enviar/confirmar solicitud | Datos completos | Solicitud enviada | verified_general_flow |
-| chip.06 | sistema | Certificaciones solicitadas/recibidas | `atelier-manual-p076.png` | Mostrar solicitud pendiente | Solicitud creada | Certificador puede completarla | verified_general_flow |
+## Leer el chip e interpretar la respuesta
 
-## Ejecucion desde app/certificador
+`nfc-read` · [Ver pantalla](https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/nfc-read) · [Abrir en el PDF](https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=153)
 
-| step_id | actor | screen_ref | image_ref | user_action | required_input | expected_result | review_status |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| chip.07 | certificador | App movil Tokenizart | `atelier-manual-p077.png` | Iniciar sesion en app | Credenciales | Home/app disponible | verified_general_flow |
-| chip.08 | certificador | Certificaciones pendientes | `atelier-manual-p077.png` | Abrir solicitud NFC pendiente | Solicitud recibida | Detalle de certificacion abierto | verified_general_flow |
-| chip.09 | certificador | Vincular NFC | `atelier-manual-p078.png` | Presionar accion de vinculacion NFC | Chip fisico disponible | App solicita acercar movil al chip | verified_general_flow |
-| chip.10 | certificador | Lectura NFC | `atelier-manual-p078.png` | Acercar movil al chip fisico | NFC activo y chip Tokenizart | Chip leido/codificado | verified_general_flow |
-| chip.11 | certificador | Resultado app | `atelier-manual-p079.png` | Confirmar lectura o revisar error | Resultado de lectura | Certificacion lista para cierre web | verified_general_flow |
-| chip.12 | certificador | Estados NFC | `atelier-manual-p082.png` | Interpretar estado del chip | Chip leido | Estado detectado: disponible, no apto, falso/clonado o ya vinculado | verified_general_flow |
+1. Usá un iPhone compatible con lectura NFC, con conexión a internet y la app Tokenizart de la App Store. Podés consultar la Galería sin iniciar sesión.
+2. En Galería, tocá el botón negro con ondas de la esquina inferior derecha. Acercá la parte superior trasera del iPhone al chip sin presionar la obra.
+3. Si se abre una ficha, el chip ya está vinculado. Compará la imagen, el título y el autor con la pieza que tenés delante.
+4. Si la app indica que el chip está disponible, podés preparar la vinculación. Leer el chip no lo vincula.
+5. Si aparece «No se encontró el TAG», repetí la lectura con un solo chip. Si no lo reconoce, consultá a soporte. Usá el chip de Tokenizart.
+6. Si la app indica que el chip no es válido, detenete y consultá a soporte. Ese aviso por sí solo no prueba una falsificación.
+7. Si no hay respuesta, revisá la conexión y la compatibilidad del teléfono. Volvé a tocar el botón de lectura y acercá el iPhone a un solo chip.
 
-## Cierre blockchain
+## Solicitar la vinculación desde Atelier
 
-| step_id | actor | screen_ref | image_ref | user_action | required_input | expected_result | review_status |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| chip.13 | owner/certificador | Certificaciones Recibidas / Taggeadas | `atelier-manual-p080.png` | Abrir certificacion NFC completada | Solicitud procesada por app | Modal de cierre disponible | verified_general_flow |
-| chip.14 | owner/certificador | Confirmacion wallet | `atelier-manual-p080.png` | Ingresar contrasena de wallet | Contrasena wallet | Transaccion habilitada | verified_general_flow |
-| chip.15 | sistema | Blockchain / historial obra | `atelier-manual-p081.png` | Registrar vinculacion | Transaccion aceptada | Obra fisica vinculada al token/chip | verified_general_flow |
+`nfc-request` · [Ver pantalla](https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/nfc-request) · [Abrir en el PDF](https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=154)
 
-## Failure modes
+1. Como titular, entrá en Obras → Propias → Minteadas. Abrí la obra y verificá el título, la foto y el Token ID. En el ejemplo, Estación sur tiene el número 802.
+2. Tocá Certificar. En «Seleccione Certificador», elegí a quien tendrá la obra y el chip a mano. Si vas a hacerlo vos, elegí tu nombre.
+3. Si falta esa persona, tocá +, ingresá el correo de su cuenta y elegí Agregar Contacto. Seleccionala en la lista.
+4. En Tipo de Certificación, elegí Vinculación NFC y tocá Enviar Solicitud.
+5. Comprobá la obra y el certificador en el resumen. Tocá Confirmar Solicitud y después Aceptar.
+6. Buscá el pedido en Certificaciones → Solicitadas → Pendientes. Si hay un error y aún no empezó la vinculación, tocá la X de la fila, Eliminar y Aceptar.
 
-- Obra no minteada.
-- Certificador no agendado.
-- App movil no disponible o sin NFC activo.
-- Chip virgen/generico no apto para Tokenizart.
-- Chip falso, clonado o ya vinculado.
-- Contrasena wallet incorrecta.
+## Preparar la etiqueta VOID y vincular el chip
 
-## Gbrain index policy
+`nfc-write` · [Ver pantalla](https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/nfc-write) · [Abrir en el PDF](https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=155)
 
-Indexar como `verified` con `flow_id: chip`. Para respuestas finales, recuperar tambien [Vinculacion-Chip-NFC](../Actions/Vinculacion-Chip-NFC.md).
+1. Como certificador, reuní la obra, el chip disponible, la etiqueta VOID con holograma y las instrucciones del ToolBox. Si el soporte es metálico o va a la intemperie, consultá qué modelo usar.
+2. En el menú de Tokenizart, tocá Iniciar Sesión. Ingresá el correo y la contraseña de la cuenta que recibió el pedido. Reservá la contraseña de la wallet para la firma en Atelier.
+3. Abrí Certificaciones Pendientes y tocá la obra. Revisá el pedido en Certificación y la pieza en Obra. Si no coinciden, detenete antes de fijar el chip.
+4. Seguí las instrucciones del kit para colocar el chip y el sello VOID en el dorso de la obra. Si la superficie es frágil o tenés dudas, consultá antes de adherirlos.
+5. Tocá Vincular NFC. Acercá la parte superior del iPhone al chip y mantenela quieta hasta que la app responda.
+6. Cuando aparezca «Tag Vinculado», volvé a Atelier para completar la certificación. Si se interrumpe la vinculación, revisá el estado en la web antes de volver a acercar el teléfono.
 
-## Alcance production
+## Comprobar que la obra figura en Taggeadas
 
-Estos micro-pasos quedan verificados como flujo general publico `Nivel 5`, por correspondencia con la nota de accion verificada y el Manual Atelier. Pueden entrar al store `production` para soporte, educacion y chatbot publico.
+`nfc-tagged` · [Ver pantalla](https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/nfc-tagged) · [Abrir en el PDF](https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=156)
 
-Reservas: no usar esta nota para afirmar disponibilidad exacta de botones, nombres de pantallas, estados vivos, costos, tiempos o comportamiento transaccional sin contraste posterior contra Atelier activo. Si una fuente nueva contradice estos pasos, crear alerta Fix-Center antes de reemplazar la version canonica.
+1. Volvé a la web de Atelier con la cuenta del certificador. Abrí Certificaciones → Recibidas y elegí Taggeadas.
+2. Buscá la obra por título. Compará el propietario y el tipo de certificación con la solicitud original.
+3. Tocá el escudo de esa fila en Acciones. En Nueva Certificación, comprobá la obra, el tipo Vinculación NFC y el valor de Tag.
+4. Si la obra sigue en Pendientes con el escudo deshabilitado, actualizá la lista. Si la app indicó éxito y el estado no cambia, consultá a soporte sin repetir la vinculación.
+
+## Firmar en Atelier y verificar el comprobante
+
+`nfc-issue` · [Ver pantalla](https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/nfc-issue) · [Abrir en el PDF](https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=158)
+
+1. En Nueva Certificación, revisá el campo Tag. Si la obra o el chip no corresponden, cerrá la ventana sin firmar.
+2. En Resumen de la operación, comprobá que tengas un voucher de Vinculación NFC. Lo consume la cuenta del certificador.
+3. En Autorizar esta operación, elegí Passkey del dispositivo si está habilitada. Si elegís Contraseña de transacciones, ingresá la de tu wallet.
+4. Tocá Certificar, leé la confirmación y elegí Aceptar. Si usás Passkey, aprobá una sola vez cuando te lo pida el dispositivo.
+5. Esperá el aviso de éxito y tocá Ver comprobante. Como certificador, buscá el registro en Recibidas → Certificadas. Como titular, consultá Solicitadas → Realizadas.
+6. Abrí la ficha de la obra, tocá Dar vuelta la obra y desplegá el sello NFC en Historia de la obra. Volvé a leer el chip desde Galería y compará las fichas.

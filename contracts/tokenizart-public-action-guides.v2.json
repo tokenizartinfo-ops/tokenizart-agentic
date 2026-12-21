@@ -1,0 +1,2854 @@
+{
+  "contract": "tokenizart.public_action_guides.v2",
+  "version": "2.0.0",
+  "access_level": "Nivel 5",
+  "mode": "read_only",
+  "account_access": false,
+  "may_sign": false,
+  "may_execute": false,
+  "languages": {
+    "es": {
+      "index": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/atelier/manual/",
+      "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf",
+      "steps": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/agent-guides/es-steps.json",
+      "chapters": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/agent-guides/es.json",
+      "text": "docs/ACTION-GUIDES.es.md"
+    },
+    "en": {
+      "index": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/en/atelier/manual/",
+      "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-EN.pdf",
+      "steps": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/agent-guides/en-steps.json",
+      "chapters": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/agent-guides/en.json",
+      "text": "docs/ACTION-GUIDES.en.md"
+    },
+    "pt": {
+      "index": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/pt-br/atelier/manual/",
+      "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-PT.pdf",
+      "steps": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/agent-guides/pt-steps.json",
+      "chapters": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/agent-guides/pt.json",
+      "text": "docs/ACTION-GUIDES.pt.md"
+    }
+  },
+  "chapters": [
+    {
+      "id": "overview",
+      "titles": {
+        "es": "¿Qué es Atelier?",
+        "en": "What is Atelier?",
+        "pt": "O que é o Atelier?"
+      },
+      "steps": [],
+      "links": {
+        "es": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/atelier/manual/#ch-overview",
+        "en": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/en/atelier/manual/#ch-overview",
+        "pt": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/pt-br/atelier/manual/#ch-overview"
+      }
+    },
+    {
+      "id": "visit",
+      "titles": {
+        "es": "Entrar y explorar",
+        "en": "Exploring Atelier",
+        "pt": "Explorar o Atelier"
+      },
+      "steps": [
+        "entrance",
+        "context",
+        "tools",
+        "demo",
+        "gallery",
+        "art",
+        "history",
+        "evidence",
+        "ipfs"
+      ],
+      "links": {
+        "es": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/atelier/manual/#ch-visit",
+        "en": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/en/atelier/manual/#ch-visit",
+        "pt": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/pt-br/atelier/manual/#ch-visit"
+      }
+    },
+    {
+      "id": "account",
+      "titles": {
+        "es": "Cuenta y acceso",
+        "en": "Account and sign-in",
+        "pt": "Conta e acesso"
+      },
+      "steps": [
+        "account-sign-in",
+        "account-register",
+        "account-activate",
+        "account-google-link",
+        "account-google-sign-in",
+        "account-google-register",
+        "apple",
+        "account-reset",
+        "account-password",
+        "account-profile",
+        "account-appearance",
+        "account-sign-out",
+        "account-delete"
+      ],
+      "links": {
+        "es": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/atelier/manual/#ch-account",
+        "en": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/en/atelier/manual/#ch-account",
+        "pt": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/pt-br/atelier/manual/#ch-account"
+      }
+    },
+    {
+      "id": "space",
+      "titles": {
+        "es": "Mi Atelier",
+        "en": "My Atelier",
+        "pt": "Meu Atelier"
+      },
+      "steps": [
+        "menu",
+        "mobile",
+        "own",
+        "contacts"
+      ],
+      "links": {
+        "es": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/atelier/manual/#ch-space",
+        "en": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/en/atelier/manual/#ch-space",
+        "pt": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/pt-br/atelier/manual/#ch-space"
+      }
+    },
+    {
+      "id": "wallet",
+      "titles": {
+        "es": "Wallet, Passkey y recuperación",
+        "en": "Wallet, passkeys and recovery",
+        "pt": "Carteira, passkeys e recuperação"
+      },
+      "steps": [
+        "wallet-create",
+        "wallet-credentials",
+        "wallet-passkey",
+        "wallet-device",
+        "wallet-replace",
+        "wallet-code",
+        "wallet-sign",
+        "wallet-help"
+      ],
+      "links": {
+        "es": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/atelier/manual/#ch-wallet",
+        "en": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/en/atelier/manual/#ch-wallet",
+        "pt": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/pt-br/atelier/manual/#ch-wallet"
+      }
+    },
+    {
+      "id": "vouchers",
+      "titles": {
+        "es": "Vouchers y saldos",
+        "en": "Vouchers and balances",
+        "pt": "Vouchers e saldos"
+      },
+      "steps": [
+        "vouchers-balance",
+        "vouchers-use",
+        "vouchers-reservation"
+      ],
+      "links": {
+        "es": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/atelier/manual/#ch-vouchers",
+        "en": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/en/atelier/manual/#ch-vouchers",
+        "pt": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/pt-br/atelier/manual/#ch-vouchers"
+      }
+    },
+    {
+      "id": "record",
+      "titles": {
+        "es": "Cargar y editar una obra",
+        "en": "Add and edit an artwork",
+        "pt": "Cadastre e edite uma obra"
+      },
+      "steps": [
+        "load",
+        "main",
+        "technical",
+        "sheet",
+        "edit",
+        "remove"
+      ],
+      "links": {
+        "es": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/atelier/manual/#ch-record",
+        "en": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/en/atelier/manual/#ch-record",
+        "pt": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/pt-br/atelier/manual/#ch-record"
+      }
+    },
+    {
+      "id": "mint",
+      "titles": {
+        "es": "Mint e identidad digital",
+        "en": "Mint and digital identity",
+        "pt": "Mint e identidade digital"
+      },
+      "steps": [
+        "mint-single",
+        "mint-list",
+        "mint-group",
+        "mint-check"
+      ],
+      "links": {
+        "es": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/atelier/manual/#ch-mint",
+        "en": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/en/atelier/manual/#ch-mint",
+        "pt": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/pt-br/atelier/manual/#ch-mint"
+      }
+    },
+    {
+      "id": "certify",
+      "titles": {
+        "es": "Certify de una obra",
+        "en": "Certify a single artwork",
+        "pt": "Certify de uma obra"
+      },
+      "steps": [
+        "cert-request",
+        "cert-sent",
+        "cert-receive",
+        "cert-issue",
+        "cert-proof"
+      ],
+      "links": {
+        "es": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/atelier/manual/#ch-certify",
+        "en": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/en/atelier/manual/#ch-certify",
+        "pt": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/pt-br/atelier/manual/#ch-certify"
+      }
+    },
+    {
+      "id": "studio",
+      "titles": {
+        "es": "Estudio de certificados",
+        "en": "Certificate studio",
+        "pt": "Estúdio de certificados"
+      },
+      "steps": [
+        "studio-open",
+        "studio-data",
+        "studio-design",
+        "studio-export",
+        "studio-batch"
+      ],
+      "links": {
+        "es": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/atelier/manual/#ch-studio",
+        "en": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/en/atelier/manual/#ch-studio",
+        "pt": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/pt-br/atelier/manual/#ch-studio"
+      }
+    },
+    {
+      "id": "batch",
+      "titles": {
+        "es": "Certify por lote",
+        "en": "Batch Certify",
+        "pt": "Certify em lote"
+      },
+      "steps": [
+        "batch-request",
+        "batch-sent",
+        "batch-self",
+        "batch-review",
+        "batch-files",
+        "batch-sign",
+        "batch-proof",
+        "batch-status"
+      ],
+      "links": {
+        "es": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/atelier/manual/#ch-batch",
+        "en": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/en/atelier/manual/#ch-batch",
+        "pt": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/pt-br/atelier/manual/#ch-batch"
+      }
+    },
+    {
+      "id": "nfc",
+      "titles": {
+        "es": "Del chip a la historia de la obra",
+        "en": "From the tag to the story of a work",
+        "pt": "Do chip à história da obra"
+      },
+      "steps": [
+        "nfc-read",
+        "nfc-request",
+        "nfc-write",
+        "nfc-tagged",
+        "nfc-issue"
+      ],
+      "links": {
+        "es": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/atelier/manual/#ch-nfc",
+        "en": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/en/atelier/manual/#ch-nfc",
+        "pt": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/pt-br/atelier/manual/#ch-nfc"
+      }
+    },
+    {
+      "id": "sharing",
+      "titles": {
+        "es": "Compartir y cuidar la privacidad",
+        "en": "Sharing and privacy",
+        "pt": "Compartilhamento e privacidade"
+      },
+      "steps": [
+        "visibility",
+        "partial",
+        "share",
+        "share-pdf",
+        "private"
+      ],
+      "links": {
+        "es": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/atelier/manual/#ch-sharing",
+        "en": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/en/atelier/manual/#ch-sharing",
+        "pt": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/pt-br/atelier/manual/#ch-sharing"
+      }
+    },
+    {
+      "id": "collections",
+      "titles": {
+        "es": "Mis colecciones y sala 3D",
+        "en": "My collections and 3D room",
+        "pt": "Minhas coleções e sala 3D"
+      },
+      "steps": [
+        "collections",
+        "col-edit",
+        "col-design",
+        "col-order",
+        "col-save",
+        "col-room",
+        "col-zoom",
+        "col-share",
+        "col-confirm"
+      ],
+      "links": {
+        "es": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/atelier/manual/#ch-collections",
+        "en": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/en/atelier/manual/#ch-collections",
+        "pt": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/pt-br/atelier/manual/#ch-collections"
+      }
+    },
+    {
+      "id": "manage",
+      "titles": {
+        "es": "Gestores y obras gestionadas",
+        "en": "Managers and managed artworks",
+        "pt": "Gerentes e obras gerenciadas"
+      },
+      "steps": [
+        "manage-add",
+        "manage-upload",
+        "manage-edit",
+        "manage-remove"
+      ],
+      "links": {
+        "es": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/atelier/manual/#ch-manage",
+        "en": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/en/atelier/manual/#ch-manage",
+        "pt": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/pt-br/atelier/manual/#ch-manage"
+      }
+    },
+    {
+      "id": "transfer",
+      "titles": {
+        "es": "Transferir una obra",
+        "en": "Transfer an artwork",
+        "pt": "Transferir uma obra"
+      },
+      "steps": [
+        "transfer-check",
+        "transfer-recipient",
+        "transfer-sign"
+      ],
+      "links": {
+        "es": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/atelier/manual/#ch-transfer",
+        "en": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/en/atelier/manual/#ch-transfer",
+        "pt": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/pt-br/atelier/manual/#ch-transfer"
+      }
+    },
+    {
+      "id": "escrow",
+      "titles": {
+        "es": "Escrow y custodia temporal",
+        "en": "Escrow and temporary custody",
+        "pt": "Escrow e custódia temporária"
+      },
+      "steps": [
+        "escrow-demo",
+        "escrow-draft",
+        "escrow-document",
+        "escrow-invitation",
+        "escrow-review",
+        "escrow-register",
+        "escrow-deposit",
+        "escrow-certify",
+        "escrow-release",
+        "escrow-receipts",
+        "escrow-pending"
+      ],
+      "links": {
+        "es": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/atelier/manual/#ch-escrow",
+        "en": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/en/atelier/manual/#ch-escrow",
+        "pt": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/pt-br/atelier/manual/#ch-escrow"
+      }
+    },
+    {
+      "id": "help",
+      "titles": {
+        "es": "Ayuda y permisos de lectura",
+        "en": "Help and read access",
+        "pt": "Ajuda e permissões de leitura"
+      },
+      "steps": [
+        "help-companion",
+        "help-copilot",
+        "help-connect",
+        "help-revoke",
+        "help-voice",
+        "help-agents",
+        "help-support"
+      ],
+      "links": {
+        "es": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/atelier/manual/#ch-help",
+        "en": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/en/atelier/manual/#ch-help",
+        "pt": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/pt-br/atelier/manual/#ch-help"
+      }
+    },
+    {
+      "id": "purpose",
+      "titles": {
+        "es": "¿Para qué sirve Tokenizart?",
+        "en": "What is Tokenizart for?",
+        "pt": "Para que serve a Tokenizart?"
+      },
+      "steps": [],
+      "links": {
+        "es": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/atelier/manual/#ch-purpose",
+        "en": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/en/atelier/manual/#ch-purpose",
+        "pt": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/pt-br/atelier/manual/#ch-purpose"
+      }
+    },
+    {
+      "id": "patronage",
+      "titles": {
+        "es": "Mecenazgo para empresas y personas",
+        "en": "Art patronage for businesses and individuals",
+        "pt": "Mecenato para empresas e pessoas"
+      },
+      "steps": [],
+      "links": {
+        "es": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/atelier/manual/#ch-patronage",
+        "en": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/en/atelier/manual/#ch-patronage",
+        "pt": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/pt-br/atelier/manual/#ch-patronage"
+      }
+    },
+    {
+      "id": "curate",
+      "titles": {
+        "es": "¿Qué verá mi invitado?",
+        "en": "What will my guest see?",
+        "pt": "O que meu convidado verá?"
+      },
+      "steps": [],
+      "links": {
+        "es": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/atelier/manual/#ch-curate",
+        "en": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/en/atelier/manual/#ch-curate",
+        "pt": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/pt-br/atelier/manual/#ch-curate"
+      }
+    }
+  ],
+  "guides": [
+    {
+      "id": "entrance",
+      "chapter": "visit",
+      "state": "guide_only",
+      "locales": {
+        "es": {
+          "label": "Elegí tu recorrido",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/entrance",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=5"
+        },
+        "en": {
+          "label": "Choose a path",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#en/entrance",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-EN.pdf#page=5"
+        },
+        "pt": {
+          "label": "Escolha seu caminho",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#pt/entrance",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-PT.pdf#page=5"
+        }
+      }
+    },
+    {
+      "id": "context",
+      "chapter": "visit",
+      "state": "guide_only",
+      "locales": {
+        "es": {
+          "label": "Reconstruir la procedencia",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/context",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=8"
+        },
+        "en": {
+          "label": "Trace an artwork’s provenance",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#en/context",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-EN.pdf#page=8"
+        },
+        "pt": {
+          "label": "Reconstrua a procedência",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#pt/context",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-PT.pdf#page=8"
+        }
+      }
+    },
+    {
+      "id": "tools",
+      "chapter": "visit",
+      "state": "guide_only",
+      "locales": {
+        "es": {
+          "label": "Los siete sellos",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/tools",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=11"
+        },
+        "en": {
+          "label": "The seven seals",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#en/tools",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-EN.pdf#page=11"
+        },
+        "pt": {
+          "label": "Os sete selos",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#pt/tools",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-PT.pdf#page=11"
+        }
+      }
+    },
+    {
+      "id": "demo",
+      "chapter": "visit",
+      "state": "guide_only",
+      "locales": {
+        "es": {
+          "label": "Seguí la historia de Retro Rubik",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/demo",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=13"
+        },
+        "en": {
+          "label": "Trace the history of Retro Rubik",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#en/demo",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-EN.pdf#page=13"
+        },
+        "pt": {
+          "label": "Acompanhe a história de Retro Rubik",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#pt/demo",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-PT.pdf#page=13"
+        }
+      }
+    },
+    {
+      "id": "gallery",
+      "chapter": "visit",
+      "state": "guide_only",
+      "locales": {
+        "es": {
+          "label": "Buscar en Gallery",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/gallery",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=15"
+        },
+        "en": {
+          "label": "Search Gallery",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#en/gallery",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-EN.pdf#page=15"
+        },
+        "pt": {
+          "label": "Buscar na Gallery",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#pt/gallery",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-PT.pdf#page=15"
+        }
+      }
+    },
+    {
+      "id": "art",
+      "chapter": "visit",
+      "state": "guide_only",
+      "locales": {
+        "es": {
+          "label": "Leer la ficha de una obra",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/art",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=19"
+        },
+        "en": {
+          "label": "Read an artwork record",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#en/art",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-EN.pdf#page=19"
+        },
+        "pt": {
+          "label": "Ler a ficha de uma obra",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#pt/art",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-PT.pdf#page=19"
+        }
+      }
+    },
+    {
+      "id": "history",
+      "chapter": "visit",
+      "state": "guide_only",
+      "locales": {
+        "es": {
+          "label": "Abrir un certificado y sus archivos",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/history",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=22"
+        },
+        "en": {
+          "label": "Open a certificate and its files",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#en/history",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-EN.pdf#page=22"
+        },
+        "pt": {
+          "label": "Abrir um certificado e seus arquivos",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#pt/history",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-PT.pdf#page=22"
+        }
+      }
+    },
+    {
+      "id": "evidence",
+      "chapter": "visit",
+      "state": "guide_only",
+      "locales": {
+        "es": {
+          "label": "Comprobar el Mint y la transacción",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/evidence",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=25"
+        },
+        "en": {
+          "label": "Check the Mint and transaction",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#en/evidence",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-EN.pdf#page=25"
+        },
+        "pt": {
+          "label": "Conferir o Mint e a transação",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#pt/evidence",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-PT.pdf#page=25"
+        }
+      }
+    },
+    {
+      "id": "ipfs",
+      "chapter": "visit",
+      "state": "guide_only",
+      "locales": {
+        "es": {
+          "label": "Distinguir la ficha, la imagen y el archivo",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/ipfs",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=27"
+        },
+        "en": {
+          "label": "Find the record, image and attachment",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#en/ipfs",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-EN.pdf#page=27"
+        },
+        "pt": {
+          "label": "Localize ficha, imagem e anexo",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#pt/ipfs",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-PT.pdf#page=27"
+        }
+      }
+    },
+    {
+      "id": "account-sign-in",
+      "chapter": "account",
+      "state": "guide_only",
+      "locales": {
+        "es": {
+          "label": "Entrar con correo y contraseña",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/account-sign-in",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=31"
+        },
+        "en": {
+          "label": "Sign in with email and password",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#en/account-sign-in",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-EN.pdf#page=31"
+        },
+        "pt": {
+          "label": "Entrar com e-mail e senha",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#pt/account-sign-in",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-PT.pdf#page=31"
+        }
+      }
+    },
+    {
+      "id": "account-register",
+      "chapter": "account",
+      "state": "guide_only",
+      "locales": {
+        "es": {
+          "label": "Crear una cuenta con correo",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/account-register",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=32"
+        },
+        "en": {
+          "label": "Create an account with email",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#en/account-register",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-EN.pdf#page=32"
+        },
+        "pt": {
+          "label": "Criar uma conta com e-mail",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#pt/account-register",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-PT.pdf#page=32"
+        }
+      }
+    },
+    {
+      "id": "account-activate",
+      "chapter": "account",
+      "state": "guide_only",
+      "locales": {
+        "es": {
+          "label": "Confirmar el correo y completar tus datos",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/account-activate",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=33"
+        },
+        "en": {
+          "label": "Verify your email and complete your details",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#en/account-activate",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-EN.pdf#page=33"
+        },
+        "pt": {
+          "label": "Confirmar o e-mail e preencher seus dados",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#pt/account-activate",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-PT.pdf#page=33"
+        }
+      }
+    },
+    {
+      "id": "account-google-link",
+      "chapter": "account",
+      "state": "guide_only",
+      "locales": {
+        "es": {
+          "label": "Vincular Google a tu cuenta actual",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/account-google-link",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=34"
+        },
+        "en": {
+          "label": "Link Google to your existing account",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#en/account-google-link",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-EN.pdf#page=34"
+        },
+        "pt": {
+          "label": "Vincular o Google à sua conta atual",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#pt/account-google-link",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-PT.pdf#page=34"
+        }
+      }
+    },
+    {
+      "id": "account-google-sign-in",
+      "chapter": "account",
+      "state": "guide_only",
+      "locales": {
+        "es": {
+          "label": "Entrar con Google después de vincular la cuenta",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/account-google-sign-in",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=36"
+        },
+        "en": {
+          "label": "Sign in with a linked Google account",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#en/account-google-sign-in",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-EN.pdf#page=36"
+        },
+        "pt": {
+          "label": "Entrar com uma conta do Google vinculada",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#pt/account-google-sign-in",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-PT.pdf#page=36"
+        }
+      }
+    },
+    {
+      "id": "account-google-register",
+      "chapter": "account",
+      "state": "guide_only",
+      "locales": {
+        "es": {
+          "label": "Crear o retomar un registro con Google",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/account-google-register",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=38"
+        },
+        "en": {
+          "label": "Create or resume a Google signup",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#en/account-google-register",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-EN.pdf#page=38"
+        },
+        "pt": {
+          "label": "Criar ou retomar um cadastro com o Google",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#pt/account-google-register",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-PT.pdf#page=38"
+        }
+      }
+    },
+    {
+      "id": "apple",
+      "chapter": "account",
+      "state": "preview",
+      "locales": {
+        "es": {
+          "label": "Adelanto del ingreso con Apple",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/apple",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=39"
+        },
+        "en": {
+          "label": "Preview of Apple sign-in",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#en/apple",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-EN.pdf#page=39"
+        },
+        "pt": {
+          "label": "Prévia do acesso com a Apple",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#pt/apple",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-PT.pdf#page=39"
+        }
+      }
+    },
+    {
+      "id": "account-reset",
+      "chapter": "account",
+      "state": "guide_only",
+      "locales": {
+        "es": {
+          "label": "Recuperar el acceso si olvidaste la contraseña",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/account-reset",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=40"
+        },
+        "en": {
+          "label": "Reset a forgotten password",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#en/account-reset",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-EN.pdf#page=40"
+        },
+        "pt": {
+          "label": "Recuperar o acesso se esqueceu a senha",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#pt/account-reset",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-PT.pdf#page=40"
+        }
+      }
+    },
+    {
+      "id": "account-password",
+      "chapter": "account",
+      "state": "guide_only",
+      "locales": {
+        "es": {
+          "label": "Cambiar la contraseña de tu cuenta",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/account-password",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=41"
+        },
+        "en": {
+          "label": "Change your account password",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#en/account-password",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-EN.pdf#page=41"
+        },
+        "pt": {
+          "label": "Alterar a senha da conta",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#pt/account-password",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-PT.pdf#page=41"
+        }
+      }
+    },
+    {
+      "id": "account-profile",
+      "chapter": "account",
+      "state": "guide_only",
+      "locales": {
+        "es": {
+          "label": "Consultar y editar tu perfil y tu foto",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/account-profile",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=42"
+        },
+        "en": {
+          "label": "View and edit your profile and photo",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#en/account-profile",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-EN.pdf#page=42"
+        },
+        "pt": {
+          "label": "Consultar e editar seu perfil e sua foto",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#pt/account-profile",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-PT.pdf#page=42"
+        }
+      }
+    },
+    {
+      "id": "account-appearance",
+      "chapter": "account",
+      "state": "guide_only",
+      "locales": {
+        "es": {
+          "label": "Elegir idioma y apariencia",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/account-appearance",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=44"
+        },
+        "en": {
+          "label": "Choose a language and appearance",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#en/account-appearance",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-EN.pdf#page=44"
+        },
+        "pt": {
+          "label": "Escolher o idioma e a aparência",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#pt/account-appearance",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-PT.pdf#page=44"
+        }
+      }
+    },
+    {
+      "id": "account-sign-out",
+      "chapter": "account",
+      "state": "guide_only",
+      "locales": {
+        "es": {
+          "label": "Cerrar sesión",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/account-sign-out",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=46"
+        },
+        "en": {
+          "label": "Sign out",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#en/account-sign-out",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-EN.pdf#page=46"
+        },
+        "pt": {
+          "label": "Sair da conta",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#pt/account-sign-out",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-PT.pdf#page=46"
+        }
+      }
+    },
+    {
+      "id": "account-delete",
+      "chapter": "account",
+      "state": "guide_only",
+      "locales": {
+        "es": {
+          "label": "Eliminar una cuenta de forma permanente",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/account-delete",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=47"
+        },
+        "en": {
+          "label": "Permanently delete an account",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#en/account-delete",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-EN.pdf#page=47"
+        },
+        "pt": {
+          "label": "Excluir uma conta permanentemente",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#pt/account-delete",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-PT.pdf#page=47"
+        }
+      }
+    },
+    {
+      "id": "menu",
+      "chapter": "space",
+      "state": "guide_only",
+      "locales": {
+        "es": {
+          "label": "Ubicarte en el panel",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/menu",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=50"
+        },
+        "en": {
+          "label": "Find your way around",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#en/menu",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-EN.pdf#page=50"
+        },
+        "pt": {
+          "label": "Conheça o painel",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#pt/menu",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-PT.pdf#page=50"
+        }
+      }
+    },
+    {
+      "id": "mobile",
+      "chapter": "space",
+      "state": "guide_only",
+      "locales": {
+        "es": {
+          "label": "Navegar desde el celular",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/mobile",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=52"
+        },
+        "en": {
+          "label": "Use Atelier on your phone",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#en/mobile",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-EN.pdf#page=52"
+        },
+        "pt": {
+          "label": "Use o Atelier no celular",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#pt/mobile",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-PT.pdf#page=52"
+        }
+      }
+    },
+    {
+      "id": "own",
+      "chapter": "space",
+      "state": "guide_only",
+      "locales": {
+        "es": {
+          "label": "Encontrar una obra propia",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/own",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=54"
+        },
+        "en": {
+          "label": "Find an artwork you own",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#en/own",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-EN.pdf#page=54"
+        },
+        "pt": {
+          "label": "Encontre uma obra sua",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#pt/own",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-PT.pdf#page=54"
+        }
+      }
+    },
+    {
+      "id": "contacts",
+      "chapter": "space",
+      "state": "guide_only",
+      "locales": {
+        "es": {
+          "label": "Guardar y quitar contactos",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/contacts",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=56"
+        },
+        "en": {
+          "label": "Save and remove contacts",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#en/contacts",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-EN.pdf#page=56"
+        },
+        "pt": {
+          "label": "Salve e remova contatos",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#pt/contacts",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-PT.pdf#page=56"
+        }
+      }
+    },
+    {
+      "id": "wallet-create",
+      "chapter": "wallet",
+      "state": "guide_only",
+      "locales": {
+        "es": {
+          "label": "Crear tu Smart Wallet y guardar el respaldo",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/wallet-create",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=59"
+        },
+        "en": {
+          "label": "Create your Smart Wallet and save a backup",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#en/wallet-create",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-EN.pdf#page=59"
+        },
+        "pt": {
+          "label": "Criar sua Smart Wallet e guardar o backup",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#pt/wallet-create",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-PT.pdf#page=59"
+        }
+      }
+    },
+    {
+      "id": "wallet-credentials",
+      "chapter": "wallet",
+      "state": "guide_only",
+      "locales": {
+        "es": {
+          "label": "Identificar qué dato te pide Atelier",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/wallet-credentials",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=60"
+        },
+        "en": {
+          "label": "Know which credential Atelier needs",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#en/wallet-credentials",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-EN.pdf#page=60"
+        },
+        "pt": {
+          "label": "Identificar qual dado o Atelier pede",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#pt/wallet-credentials",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-PT.pdf#page=60"
+        }
+      }
+    },
+    {
+      "id": "wallet-passkey",
+      "chapter": "wallet",
+      "state": "guide_only",
+      "locales": {
+        "es": {
+          "label": "Configurar la primera Passkey",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/wallet-passkey",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=47"
+        },
+        "en": {
+          "label": "Set up your first passkey",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#en/wallet-passkey",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-EN.pdf#page=42"
+        },
+        "pt": {
+          "label": "Configurar a primeira passkey",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#pt/wallet-passkey",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-PT.pdf#page=47"
+        }
+      }
+    },
+    {
+      "id": "wallet-device",
+      "chapter": "wallet",
+      "state": "guide_only",
+      "locales": {
+        "es": {
+          "label": "Agregar otro dispositivo y conservar las Passkeys",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/wallet-device",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=64"
+        },
+        "en": {
+          "label": "Add another device and keep your passkeys",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#en/wallet-device",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-EN.pdf#page=64"
+        },
+        "pt": {
+          "label": "Adicionar outro dispositivo e manter as passkeys",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#pt/wallet-device",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-PT.pdf#page=64"
+        }
+      }
+    },
+    {
+      "id": "wallet-replace",
+      "chapter": "wallet",
+      "state": "guide_only",
+      "locales": {
+        "es": {
+          "label": "Recuperar el acceso tras perder las Passkeys",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/wallet-replace",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=66"
+        },
+        "en": {
+          "label": "Recover access after losing your passkeys",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#en/wallet-replace",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-EN.pdf#page=66"
+        },
+        "pt": {
+          "label": "Recuperar o acesso após perder as passkeys",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#pt/wallet-replace",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-PT.pdf#page=66"
+        }
+      }
+    },
+    {
+      "id": "wallet-code",
+      "chapter": "wallet",
+      "state": "guide_only",
+      "locales": {
+        "es": {
+          "label": "Generar un código de respaldo nuevo",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/wallet-code",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=68"
+        },
+        "en": {
+          "label": "Generate a new backup code",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#en/wallet-code",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-EN.pdf#page=68"
+        },
+        "pt": {
+          "label": "Gerar um novo código de recuperação",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#pt/wallet-code",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-PT.pdf#page=68"
+        }
+      }
+    },
+    {
+      "id": "wallet-sign",
+      "chapter": "wallet",
+      "state": "guide_only",
+      "locales": {
+        "es": {
+          "label": "Autorizar una operación con la wallet",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/wallet-sign",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=70"
+        },
+        "en": {
+          "label": "Authorize a wallet transaction",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#en/wallet-sign",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-EN.pdf#page=70"
+        },
+        "pt": {
+          "label": "Autorizar uma operação com a carteira",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#pt/wallet-sign",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-PT.pdf#page=70"
+        }
+      }
+    },
+    {
+      "id": "wallet-help",
+      "chapter": "wallet",
+      "state": "guide_only",
+      "locales": {
+        "es": {
+          "label": "Resolver problemas de acceso a la wallet",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/wallet-help",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=71"
+        },
+        "en": {
+          "label": "Troubleshoot wallet access",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#en/wallet-help",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-EN.pdf#page=71"
+        },
+        "pt": {
+          "label": "Resolver problemas de acesso à carteira",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#pt/wallet-help",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-PT.pdf#page=71"
+        }
+      }
+    },
+    {
+      "id": "vouchers-balance",
+      "chapter": "vouchers",
+      "state": "guide_only",
+      "locales": {
+        "es": {
+          "label": "Consultar los tres saldos",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/vouchers-balance",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=74"
+        },
+        "en": {
+          "label": "Check all three balances",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#en/vouchers-balance",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-EN.pdf#page=74"
+        },
+        "pt": {
+          "label": "Consultar os três saldos",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#pt/vouchers-balance",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-PT.pdf#page=74"
+        }
+      }
+    },
+    {
+      "id": "vouchers-use",
+      "chapter": "vouchers",
+      "state": "guide_only",
+      "locales": {
+        "es": {
+          "label": "Calcular cuántos vouchers necesitás",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/vouchers-use",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=76"
+        },
+        "en": {
+          "label": "Work out how many vouchers you need",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#en/vouchers-use",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-EN.pdf#page=76"
+        },
+        "pt": {
+          "label": "Calcular quantos vouchers são necessários",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#pt/vouchers-use",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-PT.pdf#page=76"
+        }
+      }
+    },
+    {
+      "id": "vouchers-reservation",
+      "chapter": "vouchers",
+      "state": "guide_only",
+      "locales": {
+        "es": {
+          "label": "Comprobar una reserva de Certify",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/vouchers-reservation",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=78"
+        },
+        "en": {
+          "label": "Check a Certify reservation",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#en/vouchers-reservation",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-EN.pdf#page=78"
+        },
+        "pt": {
+          "label": "Conferir uma reserva de Certify",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#pt/vouchers-reservation",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-PT.pdf#page=78"
+        }
+      }
+    },
+    {
+      "id": "load",
+      "chapter": "record",
+      "state": "guide_only",
+      "locales": {
+        "es": {
+          "label": "Iniciar la carga",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/load",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=82"
+        },
+        "en": {
+          "label": "Start a new record",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#en/load",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-EN.pdf#page=82"
+        },
+        "pt": {
+          "label": "Inicie o cadastro",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#pt/load",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-PT.pdf#page=82"
+        }
+      }
+    },
+    {
+      "id": "main",
+      "chapter": "record",
+      "state": "guide_only",
+      "locales": {
+        "es": {
+          "label": "Describir y adjuntar imágenes",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/main",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=84"
+        },
+        "en": {
+          "label": "Describe the work and attach images",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#en/main",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-EN.pdf#page=84"
+        },
+        "pt": {
+          "label": "Descreva a obra e anexe imagens",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#pt/main",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-PT.pdf#page=84"
+        }
+      }
+    },
+    {
+      "id": "technical",
+      "chapter": "record",
+      "state": "guide_only",
+      "locales": {
+        "es": {
+          "label": "Completar la ficha técnica",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/technical",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=86"
+        },
+        "en": {
+          "label": "Fill in the technical sheet",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#en/technical",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-EN.pdf#page=86"
+        },
+        "pt": {
+          "label": "Preencha a ficha técnica",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#pt/technical",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-PT.pdf#page=86"
+        }
+      }
+    },
+    {
+      "id": "sheet",
+      "chapter": "record",
+      "state": "guide_only",
+      "locales": {
+        "es": {
+          "label": "Cotejar lo guardado",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/sheet",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=88"
+        },
+        "en": {
+          "label": "Check the saved details",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#en/sheet",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-EN.pdf#page=88"
+        },
+        "pt": {
+          "label": "Confira os dados salvos",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#pt/sheet",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-PT.pdf#page=88"
+        }
+      }
+    },
+    {
+      "id": "edit",
+      "chapter": "record",
+      "state": "guide_only",
+      "locales": {
+        "es": {
+          "label": "Modificar datos o imágenes",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/edit",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=91"
+        },
+        "en": {
+          "label": "Edit details or photos",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#en/edit",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-EN.pdf#page=91"
+        },
+        "pt": {
+          "label": "Edite dados ou imagens",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#pt/edit",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-PT.pdf#page=91"
+        }
+      }
+    },
+    {
+      "id": "remove",
+      "chapter": "record",
+      "state": "guide_only",
+      "locales": {
+        "es": {
+          "label": "Quitar una obra sin Mint",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/remove",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=92"
+        },
+        "en": {
+          "label": "Remove an unminted item",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#en/remove",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-EN.pdf#page=92"
+        },
+        "pt": {
+          "label": "Remova uma obra sem Mint",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#pt/remove",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-PT.pdf#page=92"
+        }
+      }
+    },
+    {
+      "id": "mint-single",
+      "chapter": "mint",
+      "state": "guide_only",
+      "locales": {
+        "es": {
+          "label": "Mintear una sola obra",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/mint-single",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=95"
+        },
+        "en": {
+          "label": "Mint one artwork",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#en/mint-single",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-EN.pdf#page=95"
+        },
+        "pt": {
+          "label": "Faça o Mint de uma obra",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#pt/mint-single",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-PT.pdf#page=95"
+        }
+      }
+    },
+    {
+      "id": "mint-list",
+      "chapter": "mint",
+      "state": "guide_only",
+      "locales": {
+        "es": {
+          "label": "Seleccionar varias obras",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/mint-list",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=98"
+        },
+        "en": {
+          "label": "Select multiple artworks",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#en/mint-list",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-EN.pdf#page=98"
+        },
+        "pt": {
+          "label": "Selecione várias obras",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#pt/mint-list",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-PT.pdf#page=98"
+        }
+      }
+    },
+    {
+      "id": "mint-group",
+      "chapter": "mint",
+      "state": "guide_only",
+      "locales": {
+        "es": {
+          "label": "Autorizar el Mint múltiple",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/mint-group",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=101"
+        },
+        "en": {
+          "label": "Authorize multiple Mint",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#en/mint-group",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-EN.pdf#page=101"
+        },
+        "pt": {
+          "label": "Autorize o Mint em lote",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#pt/mint-group",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-PT.pdf#page=101"
+        }
+      }
+    },
+    {
+      "id": "mint-check",
+      "chapter": "mint",
+      "state": "guide_only",
+      "locales": {
+        "es": {
+          "label": "Verificar el resultado",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/mint-check",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=102"
+        },
+        "en": {
+          "label": "Verify the result",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#en/mint-check",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-EN.pdf#page=102"
+        },
+        "pt": {
+          "label": "Confira o resultado",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#pt/mint-check",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-PT.pdf#page=102"
+        }
+      }
+    },
+    {
+      "id": "cert-request",
+      "chapter": "certify",
+      "state": "guide_only",
+      "locales": {
+        "es": {
+          "label": "Pedir un certificado al artista",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/cert-request",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=105"
+        },
+        "en": {
+          "label": "Request a certificate from the artist",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#en/cert-request",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-EN.pdf#page=105"
+        },
+        "pt": {
+          "label": "Pedir um certificado ao artista",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#pt/cert-request",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-PT.pdf#page=105"
+        }
+      }
+    },
+    {
+      "id": "cert-sent",
+      "chapter": "certify",
+      "state": "guide_only",
+      "locales": {
+        "es": {
+          "label": "Seguir o retirar tu solicitud",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/cert-sent",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=107"
+        },
+        "en": {
+          "label": "Track or withdraw your request",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#en/cert-sent",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-EN.pdf#page=107"
+        },
+        "pt": {
+          "label": "Acompanhar ou retirar sua solicitação",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#pt/cert-sent",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-PT.pdf#page=107"
+        }
+      }
+    },
+    {
+      "id": "cert-receive",
+      "chapter": "certify",
+      "state": "guide_only",
+      "locales": {
+        "es": {
+          "label": "Revisar un pedido recibido",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/cert-receive",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=109"
+        },
+        "en": {
+          "label": "Review an incoming request",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#en/cert-receive",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-EN.pdf#page=109"
+        },
+        "pt": {
+          "label": "Analisar um pedido recebido",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#pt/cert-receive",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-PT.pdf#page=109"
+        }
+      }
+    },
+    {
+      "id": "cert-issue",
+      "chapter": "certify",
+      "state": "guide_only",
+      "locales": {
+        "es": {
+          "label": "Adjuntar las pruebas y firmar",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/cert-issue",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=111"
+        },
+        "en": {
+          "label": "Attach evidence and sign",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#en/cert-issue",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-EN.pdf#page=111"
+        },
+        "pt": {
+          "label": "Anexar os documentos e assinar",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#pt/cert-issue",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-PT.pdf#page=111"
+        }
+      }
+    },
+    {
+      "id": "cert-proof",
+      "chapter": "certify",
+      "state": "guide_only",
+      "locales": {
+        "es": {
+          "label": "Comprobar el registro o retomar un borrador",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/cert-proof",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=113"
+        },
+        "en": {
+          "label": "Verify the record or resume a draft",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#en/cert-proof",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-EN.pdf#page=113"
+        },
+        "pt": {
+          "label": "Conferir o registro ou retomar um rascunho",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#pt/cert-proof",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-PT.pdf#page=113"
+        }
+      }
+    },
+    {
+      "id": "studio-open",
+      "chapter": "studio",
+      "state": "guide_only",
+      "locales": {
+        "es": {
+          "label": "Abrir el Estudio desde un pedido",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/studio-open",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=115"
+        },
+        "en": {
+          "label": "Open the studio from a request",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#en/studio-open",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-EN.pdf#page=116"
+        },
+        "pt": {
+          "label": "Abrir o Estúdio a partir de um pedido",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#pt/studio-open",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-PT.pdf#page=116"
+        }
+      }
+    },
+    {
+      "id": "studio-data",
+      "chapter": "studio",
+      "state": "guide_only",
+      "locales": {
+        "es": {
+          "label": "Completar los datos de un COA",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/studio-data",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=117"
+        },
+        "en": {
+          "label": "Enter the details for a COA",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#en/studio-data",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-EN.pdf#page=118"
+        },
+        "pt": {
+          "label": "Preencher os dados de um COA",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#pt/studio-data",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-PT.pdf#page=118"
+        }
+      }
+    },
+    {
+      "id": "studio-design",
+      "chapter": "studio",
+      "state": "guide_only",
+      "locales": {
+        "es": {
+          "label": "Diseñar la portada y añadir anexos",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/studio-design",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=119"
+        },
+        "en": {
+          "label": "Design the cover and add appendices",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#en/studio-design",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-EN.pdf#page=120"
+        },
+        "pt": {
+          "label": "Criar a capa e incluir anexos",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#pt/studio-design",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-PT.pdf#page=120"
+        }
+      }
+    },
+    {
+      "id": "studio-export",
+      "chapter": "studio",
+      "state": "guide_only",
+      "locales": {
+        "es": {
+          "label": "Revisar y adjuntar el PDF individual",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/studio-export",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=121"
+        },
+        "en": {
+          "label": "Review and attach a single-work PDF",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#en/studio-export",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-EN.pdf#page=122"
+        },
+        "pt": {
+          "label": "Revisar e anexar o PDF individual",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#pt/studio-export",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-PT.pdf#page=122"
+        }
+      }
+    },
+    {
+      "id": "studio-batch",
+      "chapter": "studio",
+      "state": "guide_only",
+      "locales": {
+        "es": {
+          "label": "Preparar el PDF de una exhibición",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/studio-batch",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=123"
+        },
+        "en": {
+          "label": "Prepare an exhibition PDF",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#en/studio-batch",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-EN.pdf#page=124"
+        },
+        "pt": {
+          "label": "Preparar o PDF de uma exposição",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#pt/studio-batch",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-PT.pdf#page=124"
+        }
+      }
+    },
+    {
+      "id": "batch-request",
+      "chapter": "batch",
+      "state": "guide_only",
+      "locales": {
+        "es": {
+          "label": "Armar un pedido de exhibición",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/batch-request",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=126"
+        },
+        "en": {
+          "label": "Create an exhibition request",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#en/batch-request",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-EN.pdf#page=127"
+        },
+        "pt": {
+          "label": "Montar um pedido de exposição",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#pt/batch-request",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-PT.pdf#page=127"
+        }
+      }
+    },
+    {
+      "id": "batch-sent",
+      "chapter": "batch",
+      "state": "guide_only",
+      "locales": {
+        "es": {
+          "label": "Autorizar, retirar o seguir el pedido",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/batch-sent",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=130"
+        },
+        "en": {
+          "label": "Authorize, withdraw or track a request",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#en/batch-sent",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-EN.pdf#page=131"
+        },
+        "pt": {
+          "label": "Autorizar, retirar ou acompanhar o pedido",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#pt/batch-sent",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-PT.pdf#page=131"
+        }
+      }
+    },
+    {
+      "id": "batch-self",
+      "chapter": "batch",
+      "state": "guide_only",
+      "locales": {
+        "es": {
+          "label": "Pedirte un Certify de exhibición",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/batch-self",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=132"
+        },
+        "en": {
+          "label": "Request your own exhibition Certify",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#en/batch-self",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-EN.pdf#page=133"
+        },
+        "pt": {
+          "label": "Solicite a si mesmo um Certify de exposição",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#pt/batch-self",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-PT.pdf#page=133"
+        }
+      }
+    },
+    {
+      "id": "batch-review",
+      "chapter": "batch",
+      "state": "guide_only",
+      "locales": {
+        "es": {
+          "label": "Reunir pedidos de la misma muestra",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/batch-review",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=136"
+        },
+        "en": {
+          "label": "Combine requests for one exhibition",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#en/batch-review",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-EN.pdf#page=137"
+        },
+        "pt": {
+          "label": "Reunir pedidos da mesma exposição",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#pt/batch-review",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-PT.pdf#page=137"
+        }
+      }
+    },
+    {
+      "id": "batch-files",
+      "chapter": "batch",
+      "state": "guide_only",
+      "locales": {
+        "es": {
+          "label": "Revisar los documentos antes de publicarlos",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/batch-files",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=139"
+        },
+        "en": {
+          "label": "Review files before publication",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#en/batch-files",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-EN.pdf#page=140"
+        },
+        "pt": {
+          "label": "Conferir os documentos antes da publicação",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#pt/batch-files",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-PT.pdf#page=140"
+        }
+      }
+    },
+    {
+      "id": "batch-sign",
+      "chapter": "batch",
+      "state": "guide_only",
+      "locales": {
+        "es": {
+          "label": "Reservar los vouchers y firmar una vez",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/batch-sign",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=144"
+        },
+        "en": {
+          "label": "Reserve vouchers and sign once",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#en/batch-sign",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-EN.pdf#page=145"
+        },
+        "pt": {
+          "label": "Reservar os vouchers e assinar uma vez",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#pt/batch-sign",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-PT.pdf#page=145"
+        }
+      }
+    },
+    {
+      "id": "batch-proof",
+      "chapter": "batch",
+      "state": "guide_only",
+      "locales": {
+        "es": {
+          "label": "Encontrar el comprobante y verificar cada obra",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/batch-proof",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=146"
+        },
+        "en": {
+          "label": "Find the receipt and check each work",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#en/batch-proof",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-EN.pdf#page=147"
+        },
+        "pt": {
+          "label": "Localizar o comprovante e conferir cada obra",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#pt/batch-proof",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-PT.pdf#page=147"
+        }
+      }
+    },
+    {
+      "id": "batch-status",
+      "chapter": "batch",
+      "state": "guide_only",
+      "locales": {
+        "es": {
+          "label": "Si falta la confirmación de un lote",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/batch-status",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=149"
+        },
+        "en": {
+          "label": "When batch confirmation is missing",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#en/batch-status",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-EN.pdf#page=150"
+        },
+        "pt": {
+          "label": "Se faltar a confirmação do lote",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#pt/batch-status",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-PT.pdf#page=150"
+        }
+      }
+    },
+    {
+      "id": "nfc-read",
+      "chapter": "nfc",
+      "state": "guide_only",
+      "locales": {
+        "es": {
+          "label": "Leer el chip e interpretar la respuesta",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/nfc-read",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=153"
+        },
+        "en": {
+          "label": "Scan a tag and interpret the result",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#en/nfc-read",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-EN.pdf#page=154"
+        },
+        "pt": {
+          "label": "Ler o chip e interpretar a resposta",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#pt/nfc-read",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-PT.pdf#page=154"
+        }
+      }
+    },
+    {
+      "id": "nfc-request",
+      "chapter": "nfc",
+      "state": "guide_only",
+      "locales": {
+        "es": {
+          "label": "Solicitar la vinculación desde Atelier",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/nfc-request",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=154"
+        },
+        "en": {
+          "label": "Request an NFC link in Atelier",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#en/nfc-request",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-EN.pdf#page=155"
+        },
+        "pt": {
+          "label": "Solicitar a vinculação no Atelier",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#pt/nfc-request",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-PT.pdf#page=155"
+        }
+      }
+    },
+    {
+      "id": "nfc-write",
+      "chapter": "nfc",
+      "state": "guide_only",
+      "locales": {
+        "es": {
+          "label": "Preparar la etiqueta VOID y vincular el chip",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/nfc-write",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=155"
+        },
+        "en": {
+          "label": "Prepare the VOID seal and link the tag",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#en/nfc-write",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-EN.pdf#page=156"
+        },
+        "pt": {
+          "label": "Preparar a etiqueta VOID e vincular o chip",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#pt/nfc-write",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-PT.pdf#page=156"
+        }
+      }
+    },
+    {
+      "id": "nfc-tagged",
+      "chapter": "nfc",
+      "state": "guide_only",
+      "locales": {
+        "es": {
+          "label": "Comprobar que la obra figura en Taggeadas",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/nfc-tagged",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=156"
+        },
+        "en": {
+          "label": "Find the artwork under Tagged",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#en/nfc-tagged",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-EN.pdf#page=157"
+        },
+        "pt": {
+          "label": "Localizar a obra em Marcadas",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#pt/nfc-tagged",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-PT.pdf#page=157"
+        }
+      }
+    },
+    {
+      "id": "nfc-issue",
+      "chapter": "nfc",
+      "state": "guide_only",
+      "locales": {
+        "es": {
+          "label": "Firmar en Atelier y verificar el comprobante",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/nfc-issue",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=158"
+        },
+        "en": {
+          "label": "Sign the certification and check the receipt",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#en/nfc-issue",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-EN.pdf#page=159"
+        },
+        "pt": {
+          "label": "Assinar no Atelier e conferir o comprovante",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#pt/nfc-issue",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-PT.pdf#page=159"
+        }
+      }
+    },
+    {
+      "id": "visibility",
+      "chapter": "sharing",
+      "state": "guide_only",
+      "locales": {
+        "es": {
+          "label": "Decidir qué queda visible",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/visibility",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=160"
+        },
+        "en": {
+          "label": "Choose what is visible",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#en/visibility",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-EN.pdf#page=161"
+        },
+        "pt": {
+          "label": "Escolha o que fica visível",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#pt/visibility",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-PT.pdf#page=161"
+        }
+      }
+    },
+    {
+      "id": "partial",
+      "chapter": "sharing",
+      "state": "guide_only",
+      "locales": {
+        "es": {
+          "label": "Elegir las certificaciones visibles",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/partial",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=161"
+        },
+        "en": {
+          "label": "Choose visible certificates",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#en/partial",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-EN.pdf#page=162"
+        },
+        "pt": {
+          "label": "Escolha os certificados visíveis",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#pt/partial",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-PT.pdf#page=162"
+        }
+      }
+    },
+    {
+      "id": "share",
+      "chapter": "sharing",
+      "state": "guide_only",
+      "locales": {
+        "es": {
+          "label": "Enviar un enlace y ver la portada",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/share",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=163"
+        },
+        "en": {
+          "label": "Send a link and preview the cover",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#en/share",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-EN.pdf#page=164"
+        },
+        "pt": {
+          "label": "Envie um link e confira a capa",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#pt/share",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-PT.pdf#page=164"
+        }
+      }
+    },
+    {
+      "id": "share-pdf",
+      "chapter": "sharing",
+      "state": "guide_only",
+      "locales": {
+        "es": {
+          "label": "Descargar la ficha pública",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/share-pdf",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=165"
+        },
+        "en": {
+          "label": "Download a public record",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#en/share-pdf",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-EN.pdf#page=166"
+        },
+        "pt": {
+          "label": "Baixe a ficha pública",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#pt/share-pdf",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-PT.pdf#page=166"
+        }
+      }
+    },
+    {
+      "id": "private",
+      "chapter": "sharing",
+      "state": "guide_only",
+      "locales": {
+        "es": {
+          "label": "Preparar una copia privada",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/private",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=167"
+        },
+        "en": {
+          "label": "Prepare a private copy",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#en/private",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-EN.pdf#page=168"
+        },
+        "pt": {
+          "label": "Prepare uma cópia privada",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#pt/private",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-PT.pdf#page=168"
+        }
+      }
+    },
+    {
+      "id": "collections",
+      "chapter": "collections",
+      "state": "guide_only",
+      "locales": {
+        "es": {
+          "label": "Probar la guía y abrir un borrador",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/collections",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=170"
+        },
+        "en": {
+          "label": "Try the guide and open a draft",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#en/collections",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-EN.pdf#page=171"
+        },
+        "pt": {
+          "label": "Experimente o guia e abra um rascunho",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#pt/collections",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-PT.pdf#page=171"
+        }
+      }
+    },
+    {
+      "id": "col-edit",
+      "chapter": "collections",
+      "state": "guide_only",
+      "locales": {
+        "es": {
+          "label": "Presentar una colección",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/col-edit",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=172"
+        },
+        "en": {
+          "label": "Introduce your collection",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#en/col-edit",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-EN.pdf#page=173"
+        },
+        "pt": {
+          "label": "Apresente sua coleção",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#pt/col-edit",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-PT.pdf#page=173"
+        }
+      }
+    },
+    {
+      "id": "col-design",
+      "chapter": "collections",
+      "state": "guide_only",
+      "locales": {
+        "es": {
+          "label": "Comparar plantillas y estilos",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/col-design",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=174"
+        },
+        "en": {
+          "label": "Compare templates and styles",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#en/col-design",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-EN.pdf#page=175"
+        },
+        "pt": {
+          "label": "Compare modelos e estilos",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#pt/col-design",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-PT.pdf#page=175"
+        }
+      }
+    },
+    {
+      "id": "col-order",
+      "chapter": "collections",
+      "state": "guide_only",
+      "locales": {
+        "es": {
+          "label": "Ordenar y elegir portada",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/col-order",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=177"
+        },
+        "en": {
+          "label": "Arrange works and choose a cover",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#en/col-order",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-EN.pdf#page=178"
+        },
+        "pt": {
+          "label": "Organize e escolha a capa",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#pt/col-order",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-PT.pdf#page=178"
+        }
+      }
+    },
+    {
+      "id": "col-save",
+      "chapter": "collections",
+      "state": "guide_only",
+      "locales": {
+        "es": {
+          "label": "Cambiar la imagen de portada",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/col-save",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=180"
+        },
+        "en": {
+          "label": "Change the cover image",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#en/col-save",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-EN.pdf#page=181"
+        },
+        "pt": {
+          "label": "Altere a imagem de capa",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#pt/col-save",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-PT.pdf#page=181"
+        }
+      }
+    },
+    {
+      "id": "col-room",
+      "chapter": "collections",
+      "state": "guide_only",
+      "locales": {
+        "es": {
+          "label": "Comprobar la escala de la sala",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/col-room",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=183"
+        },
+        "en": {
+          "label": "Check the scale of the room",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#en/col-room",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-EN.pdf#page=184"
+        },
+        "pt": {
+          "label": "Confira a escala da sala",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#pt/col-room",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-PT.pdf#page=184"
+        }
+      }
+    },
+    {
+      "id": "col-zoom",
+      "chapter": "collections",
+      "state": "guide_only",
+      "locales": {
+        "es": {
+          "label": "Recorrer la pared y ajustar marcos",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/col-zoom",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=185"
+        },
+        "en": {
+          "label": "Move along the wall and adjust frames",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#en/col-zoom",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-EN.pdf#page=186"
+        },
+        "pt": {
+          "label": "Percorra a parede e ajuste as molduras",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#pt/col-zoom",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-PT.pdf#page=186"
+        }
+      }
+    },
+    {
+      "id": "col-share",
+      "chapter": "collections",
+      "state": "guide_only",
+      "locales": {
+        "es": {
+          "label": "Autorizar las obras y sus medidas",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/col-share",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=188"
+        },
+        "en": {
+          "label": "Authorize works and dimensions",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#en/col-share",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-EN.pdf#page=189"
+        },
+        "pt": {
+          "label": "Autorize as obras e suas medidas",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#pt/col-share",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-PT.pdf#page=189"
+        }
+      }
+    },
+    {
+      "id": "col-confirm",
+      "chapter": "collections",
+      "state": "guide_only",
+      "locales": {
+        "es": {
+          "label": "Crear, reemplazar o cerrar el enlace",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/col-confirm",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=190"
+        },
+        "en": {
+          "label": "Create, replace or close a link",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#en/col-confirm",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-EN.pdf#page=191"
+        },
+        "pt": {
+          "label": "Crie, substitua ou encerre um link",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#pt/col-confirm",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-PT.pdf#page=191"
+        }
+      }
+    },
+    {
+      "id": "manage-add",
+      "chapter": "manage",
+      "state": "guide_only",
+      "locales": {
+        "es": {
+          "label": "Dale acceso a un gestor",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/manage-add",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=193"
+        },
+        "en": {
+          "label": "Add a manager",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#en/manage-add",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-EN.pdf#page=194"
+        },
+        "pt": {
+          "label": "Adicione um gerente",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#pt/manage-add",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-PT.pdf#page=194"
+        }
+      }
+    },
+    {
+      "id": "manage-upload",
+      "chapter": "manage",
+      "state": "guide_only",
+      "locales": {
+        "es": {
+          "label": "Cargá una obra por cuenta del titular",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/manage-upload",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=195"
+        },
+        "en": {
+          "label": "Upload an artwork for its owner",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#en/manage-upload",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-EN.pdf#page=196"
+        },
+        "pt": {
+          "label": "Cadastre uma obra para o titular",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#pt/manage-upload",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-PT.pdf#page=196"
+        }
+      }
+    },
+    {
+      "id": "manage-edit",
+      "chapter": "manage",
+      "state": "guide_only",
+      "locales": {
+        "es": {
+          "label": "Revisá y corregí una ficha delegada",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/manage-edit",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=196"
+        },
+        "en": {
+          "label": "Review and edit a delegated record",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#en/manage-edit",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-EN.pdf#page=197"
+        },
+        "pt": {
+          "label": "Revise e edite uma ficha delegada",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#pt/manage-edit",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-PT.pdf#page=197"
+        }
+      }
+    },
+    {
+      "id": "manage-remove",
+      "chapter": "manage",
+      "state": "guide_only",
+      "locales": {
+        "es": {
+          "label": "Retirá el acceso de un gestor",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/manage-remove",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=197"
+        },
+        "en": {
+          "label": "Remove a manager’s access",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#en/manage-remove",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-EN.pdf#page=198"
+        },
+        "pt": {
+          "label": "Remova o acesso de um gerente",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#pt/manage-remove",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-PT.pdf#page=198"
+        }
+      }
+    },
+    {
+      "id": "transfer-check",
+      "chapter": "transfer",
+      "state": "guide_only",
+      "locales": {
+        "es": {
+          "label": "Identificá la obra antes de enviarla",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/transfer-check",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=200"
+        },
+        "en": {
+          "label": "Identify the artwork before sending it",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#en/transfer-check",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-EN.pdf#page=201"
+        },
+        "pt": {
+          "label": "Identifique a obra antes do envio",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#pt/transfer-check",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-PT.pdf#page=201"
+        }
+      }
+    },
+    {
+      "id": "transfer-recipient",
+      "chapter": "transfer",
+      "state": "guide_only",
+      "locales": {
+        "es": {
+          "label": "Elegí una de las tres formas de indicar el destino",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/transfer-recipient",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=203"
+        },
+        "en": {
+          "label": "Choose one of three ways to enter the recipient",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#en/transfer-recipient",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-EN.pdf#page=204"
+        },
+        "pt": {
+          "label": "Escolha uma das três formas de indicar o destino",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#pt/transfer-recipient",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-PT.pdf#page=204"
+        }
+      }
+    },
+    {
+      "id": "transfer-sign",
+      "chapter": "transfer",
+      "state": "guide_only",
+      "locales": {
+        "es": {
+          "label": "Autorizá y comprobá la transferencia",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/transfer-sign",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=111"
+        },
+        "en": {
+          "label": "Authorize and verify the transfer",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#en/transfer-sign",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-EN.pdf#page=111"
+        },
+        "pt": {
+          "label": "Autorize e verifique a transferência",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#pt/transfer-sign",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-PT.pdf#page=205"
+        }
+      }
+    },
+    {
+      "id": "escrow-demo",
+      "chapter": "escrow",
+      "state": "guide_only",
+      "locales": {
+        "es": {
+          "label": "Probá el recorrido con una obra de ejemplo",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/escrow-demo",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=207"
+        },
+        "en": {
+          "label": "Try the process with a sample artwork",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#en/escrow-demo",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-EN.pdf#page=208"
+        },
+        "pt": {
+          "label": "Teste o processo com uma obra de exemplo",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#pt/escrow-demo",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-PT.pdf#page=208"
+        }
+      }
+    },
+    {
+      "id": "escrow-draft",
+      "chapter": "escrow",
+      "state": "guide_only",
+      "locales": {
+        "es": {
+          "label": "Prepará una propuesta como depositante",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/escrow-draft",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=208"
+        },
+        "en": {
+          "label": "Prepare a proposal as depositor",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#en/escrow-draft",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-EN.pdf#page=209"
+        },
+        "pt": {
+          "label": "Prepare uma proposta como depositante",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#pt/escrow-draft",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-PT.pdf#page=209"
+        }
+      }
+    },
+    {
+      "id": "escrow-document",
+      "chapter": "escrow",
+      "state": "guide_only",
+      "locales": {
+        "es": {
+          "label": "Adjuntá el acuerdo y compartí la propuesta",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/escrow-document",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=209"
+        },
+        "en": {
+          "label": "Attach the agreement and share the proposal",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#en/escrow-document",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-EN.pdf#page=210"
+        },
+        "pt": {
+          "label": "Anexe o acordo e compartilhe a proposta",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#pt/escrow-document",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-PT.pdf#page=210"
+        }
+      }
+    },
+    {
+      "id": "escrow-invitation",
+      "chapter": "escrow",
+      "state": "guide_only",
+      "locales": {
+        "es": {
+          "label": "Iniciá como agente y respondé como titular",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/escrow-invitation",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=210"
+        },
+        "en": {
+          "label": "Invite as agent and respond as holder",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#en/escrow-invitation",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-EN.pdf#page=211"
+        },
+        "pt": {
+          "label": "Convide como agente e responda como titular",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#pt/escrow-invitation",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-PT.pdf#page=211"
+        }
+      }
+    },
+    {
+      "id": "escrow-review",
+      "chapter": "escrow",
+      "state": "guide_only",
+      "locales": {
+        "es": {
+          "label": "Aceptá o cerrá una propuesta",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/escrow-review",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=212"
+        },
+        "en": {
+          "label": "Accept or close a proposal",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#en/escrow-review",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-EN.pdf#page=213"
+        },
+        "pt": {
+          "label": "Aceite ou encerre uma proposta",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#pt/escrow-review",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-PT.pdf#page=213"
+        }
+      }
+    },
+    {
+      "id": "escrow-register",
+      "chapter": "escrow",
+      "state": "guide_only",
+      "locales": {
+        "es": {
+          "label": "Confirmá tu rol en Gnosis",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/escrow-register",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=213"
+        },
+        "en": {
+          "label": "Confirm your role on Gnosis",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#en/escrow-register",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-EN.pdf#page=214"
+        },
+        "pt": {
+          "label": "Confirme seu papel na Gnosis",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#pt/escrow-register",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-PT.pdf#page=214"
+        }
+      }
+    },
+    {
+      "id": "escrow-deposit",
+      "chapter": "escrow",
+      "state": "guide_only",
+      "locales": {
+        "es": {
+          "label": "Autorizá el Token ID y firmá el depósito",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/escrow-deposit",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=215"
+        },
+        "en": {
+          "label": "Approve the token ID and sign the deposit",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#en/escrow-deposit",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-EN.pdf#page=216"
+        },
+        "pt": {
+          "label": "Autorize o Token ID e assine o depósito",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#pt/escrow-deposit",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-PT.pdf#page=216"
+        }
+      }
+    },
+    {
+      "id": "escrow-certify",
+      "chapter": "escrow",
+      "state": "guide_only",
+      "locales": {
+        "es": {
+          "label": "Evaluá un Certify durante el acuerdo",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/escrow-certify",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=217"
+        },
+        "en": {
+          "label": "Consider a Certify during escrow",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#en/escrow-certify",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-EN.pdf#page=218"
+        },
+        "pt": {
+          "label": "Avalie um Certify durante o acordo",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#pt/escrow-certify",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-PT.pdf#page=218"
+        }
+      }
+    },
+    {
+      "id": "escrow-release",
+      "chapter": "escrow",
+      "state": "guide_only",
+      "locales": {
+        "es": {
+          "label": "Entregá o devolvé el token según tu rol",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/escrow-release",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=219"
+        },
+        "en": {
+          "label": "Deliver or return the token according to your role",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#en/escrow-release",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-EN.pdf#page=220"
+        },
+        "pt": {
+          "label": "Entregue ou devolva o token conforme seu papel",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#pt/escrow-release",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-PT.pdf#page=220"
+        }
+      }
+    },
+    {
+      "id": "escrow-receipts",
+      "chapter": "escrow",
+      "state": "guide_only",
+      "locales": {
+        "es": {
+          "label": "Consultá los comprobantes y el historial",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/escrow-receipts",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=221"
+        },
+        "en": {
+          "label": "Check the receipts and custody history",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#en/escrow-receipts",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-EN.pdf#page=222"
+        },
+        "pt": {
+          "label": "Consulte os comprovantes e o histórico",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#pt/escrow-receipts",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-PT.pdf#page=222"
+        }
+      }
+    },
+    {
+      "id": "escrow-pending",
+      "chapter": "escrow",
+      "state": "guide_only",
+      "locales": {
+        "es": {
+          "label": "Si una firma queda pendiente o falla",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/escrow-pending",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=223"
+        },
+        "en": {
+          "label": "If a signature is pending or fails",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#en/escrow-pending",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-EN.pdf#page=224"
+        },
+        "pt": {
+          "label": "Se uma assinatura ficar pendente ou falhar",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#pt/escrow-pending",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-PT.pdf#page=224"
+        }
+      }
+    },
+    {
+      "id": "help-companion",
+      "chapter": "help",
+      "state": "guide_only",
+      "locales": {
+        "es": {
+          "label": "Consultar a Companion sin iniciar sesión",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/help-companion",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=226"
+        },
+        "en": {
+          "label": "Ask Companion without signing in",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#en/help-companion",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-EN.pdf#page=227"
+        },
+        "pt": {
+          "label": "Consultar o Companion sem entrar na conta",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#pt/help-companion",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-PT.pdf#page=227"
+        }
+      }
+    },
+    {
+      "id": "help-copilot",
+      "chapter": "help",
+      "state": "guide_only",
+      "locales": {
+        "es": {
+          "label": "Abrir Copilot y encontrar una guía",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/help-copilot",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=228"
+        },
+        "en": {
+          "label": "Open Copilot and find a guide",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#en/help-copilot",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-EN.pdf#page=229"
+        },
+        "pt": {
+          "label": "Abrir o Copilot e encontrar um guia",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#pt/help-copilot",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-PT.pdf#page=229"
+        }
+      }
+    },
+    {
+      "id": "help-connect",
+      "chapter": "help",
+      "state": "guide_only",
+      "locales": {
+        "es": {
+          "label": "Dar permiso a Owner Live",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/help-connect",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=230"
+        },
+        "en": {
+          "label": "Grant Owner Live read access",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#en/help-connect",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-EN.pdf#page=231"
+        },
+        "pt": {
+          "label": "Autorizar o Owner Live",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#pt/help-connect",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-PT.pdf#page=231"
+        }
+      }
+    },
+    {
+      "id": "help-revoke",
+      "chapter": "help",
+      "state": "guide_only",
+      "locales": {
+        "es": {
+          "label": "Retirar el permiso de Owner Live",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/help-revoke",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=232"
+        },
+        "en": {
+          "label": "Withdraw Owner Live permission",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#en/help-revoke",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-EN.pdf#page=233"
+        },
+        "pt": {
+          "label": "Revogar a permissão do Owner Live",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#pt/help-revoke",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-PT.pdf#page=233"
+        }
+      }
+    },
+    {
+      "id": "help-voice",
+      "chapter": "help",
+      "state": "guide_only",
+      "locales": {
+        "es": {
+          "label": "Dictar una pregunta y escuchar la respuesta",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/help-voice",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=234"
+        },
+        "en": {
+          "label": "Dictate a question and listen to the answer",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#en/help-voice",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-EN.pdf#page=235"
+        },
+        "pt": {
+          "label": "Ditar uma pergunta e ouvir a resposta",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#pt/help-voice",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-PT.pdf#page=235"
+        }
+      }
+    },
+    {
+      "id": "help-agents",
+      "chapter": "help",
+      "state": "guide_only",
+      "locales": {
+        "es": {
+          "label": "Consultar las guías con tu propio agente",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/help-agents",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=236"
+        },
+        "en": {
+          "label": "Use the guides with your own agent",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#en/help-agents",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-EN.pdf#page=237"
+        },
+        "pt": {
+          "label": "Consultar os guias com seu próprio agente",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#pt/help-agents",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-PT.pdf#page=227"
+        }
+      }
+    },
+    {
+      "id": "help-support",
+      "chapter": "help",
+      "state": "guide_only",
+      "locales": {
+        "es": {
+          "label": "Reporte de recuperación cuando está habilitado",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/help-support",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=238"
+        },
+        "en": {
+          "label": "Report a recovery error when available",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#en/help-support",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-EN.pdf#page=239"
+        },
+        "pt": {
+          "label": "Relatar um erro de recuperação quando disponível",
+          "interactive": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#pt/help-support",
+          "pdf": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-PT.pdf#page=239"
+        }
+      }
+    }
+  ]
+}

@@ -5,61 +5,53 @@ resource: "urn:tokenizart:knowledge:03-Atelier/Micro-Steps/Mint-Micro-Steps"
 tags:
   - "tokenizart"
 status: stable
-generated: { by: tokenizart-hermes/0.1.0, at: 2026-06-14T00:00:00Z }
-verified: { by: process:tokenizart-curation, at: 2026-06-14T00:00:00Z }
+generated: { by: tokenizart-manual-export/2.0, at: 2026-12-21T00:00:00Z }
+verified: { by: process:tokenizart-curation, at: 2026-12-21T00:00:00Z }
 sources:
-  - id: tokenizart-canonical-note
-    resource: "tokenizart-brain/03-Atelier/Micro-Steps/Mint-Micro-Steps.md"
+  - id: atelier-interactive
+    resource: "https://tokenizart-biblioteca.tokenizart-info.workers.dev/atelier/manual/#ch-mint"
     title: "Mint Micro-Steps"
     author: team:tokenizart
-    last_modified: 2026-06-14
-  - id: original-public-source
-    resource: "https://tokenizart.com/wp-content/uploads/2024/04/Atelier-Manual-del-Usuario-1.pdf"
-    title: "Original public source"
-    last_modified: 2026-06-14
-source-sha256: d10f553d68870d9b0d534458afbd00a7f780f1e28708e723d6704da1f9d7c786
+    last_modified: 2026-12-21
+source-sha256: 841887973a253c1465a75291b54382163e5448851a0fe505d7a3eaa65cc850a9
 ---
 
-# Mint Micro-Steps
+# Mint e identidad digital
 
-Micro-pasos derivados de [Mint](../Actions/Mint.md) y [Manual-Mint](../User-Manuals/Manual-Mint.md).
+El Mint asocia un Token ID con el registro. Revisá el resumen y los vouchers por obra. Al terminar, abrí la historia y cotejá el comprobante. El registro por sí solo no acredita la autoría.
 
-## Flujo individual
+[Español](https://tokenizart-biblioteca.tokenizart-info.workers.dev/atelier/manual/#ch-mint) · [English](https://tokenizart-biblioteca.tokenizart-info.workers.dev/en/atelier/manual/#ch-mint) · [Português (Brasil)](https://tokenizart-biblioteca.tokenizart-info.workers.dev/pt-br/atelier/manual/#ch-mint)
 
-| step_id | actor | screen_ref | image_ref | user_action | required_input | expected_result | review_status |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| mint.01 | owner | Administracion > Obras Propias | `atelier-manual-p068.png` | Identificar obra cargada y revisada | Obra existente | Obra seleccionable para minteo | verified_general_flow |
-| mint.02 | owner | Obras Propias / detalle obra | `atelier-manual-p068.png` | Presionar accion de Mint/Mintear | Permiso owner | Modal `Mintear` abierto | verified_general_flow |
-| mint.03 | owner | Modal Mintear | `atelier-manual-p069.png` | Revisar resumen de obra y voucher a consumir | Voucher Mint disponible | Resumen de operacion visible | verified_general_flow |
-| mint.04 | owner | Modal Mintear | `atelier-manual-p069.png` | Ingresar contrasena de transacciones/wallet | Contrasena wallet | Campo de contrasena completo | verified_general_flow |
-| mint.05 | owner | Modal Mintear | `atelier-manual-p069.png` | Presionar `Confirmar Minteo` | Voucher + contrasena | Dialogo de atencion/confirmacion | verified_general_flow |
-| mint.06 | owner | Confirmacion | `atelier-manual-p069.png` | Aceptar inicio de minteo | Decision confirmada | Proceso blockchain iniciado | verified_general_flow |
-| mint.07 | sistema | Progreso blockchain | `atelier-manual-p069.png` | Esperar sin salir ni volver atras | Operacion en curso | Confirmacion de exito o error | verified_general_flow |
-| mint.08 | sistema | Resultado exito | `atelier-manual-p069.png` | Mostrar minteo exitoso y comprobante | Transaccion completada | Obra tokenizada | verified_general_flow |
-| mint.09 | sistema | Resultado error | `atelier-manual-p069.png` | Mostrar error de minteo | Error de contrasena u operacion | Usuario debe revisar contrasena o contactar soporte | verified_general_flow |
+## Mintear una sola obra
 
-## Mint por lote
+`mint-single` · [Ver pantalla](https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/mint-single) · [Abrir en el PDF](https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=95)
 
-| step_id | actor | screen_ref | image_ref | user_action | required_input | expected_result | review_status |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| mint_lote.01 | owner | Mint por lote | `atelier-manual-p070.png` | Seleccionar varias obras aptas | Obras cargadas y revisadas | Lote preparado | verified_general_flow |
-| mint_lote.02 | owner | Mint por lote | `atelier-manual-p070.png` | Verificar vouchers disponibles | Un voucher por obra | Operacion habilitada si hay saldo suficiente | verified_general_flow |
-| mint_lote.03 | owner | Mint por lote | `atelier-manual-p070.png` | Confirmar minteo por lote | Contrasena wallet | Minteos iniciados | verified_general_flow |
-| mint_lote.04 | sistema | Resultado lote | `atelier-manual-p070.png` | Informar exito/error por obra | Procesamiento blockchain | Estado individual de cada obra actualizado | verified_general_flow |
+1. En Propias → Por mintear, abrí la pieza. Comprobá la foto, el título, las medidas y el autor.
+2. Tocá Mintear. Compará el resumen con la obra y revisá el consumo de un voucher de Mint y el saldo disponible.
+3. Elegí Passkey si está habilitada o ingresá tu contraseña de transacciones. Si la Passkey sigue inactiva, revisá la wallet en tu perfil.
+4. Tocá Confirmar minteo y completá la verificación del dispositivo si aparece. Esperá la respuesta.
 
-## Failure modes
+## Seleccionar varias obras
 
-- Contrasena de wallet incorrecta.
-- Falta de voucher Mint.
-- Usuario abandona la pantalla antes de confirmacion.
-- Error blockchain o demora de confirmacion.
+`mint-list` · [Ver pantalla](https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/mint-list) · [Abrir en el PDF](https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=98)
 
-## Gbrain index policy
+1. En Obras propias elegí Mintear obras para ver las pendientes.
+2. Tocá cada tarjeta que quieras incluir. Comprobá la marca de selección. Volvé a tocar una marcada para quitarla.
+3. Pulsá Mintear para abrir el resumen. Compará el número y los nombres con tu lista.
 
-Indexar como `verified` con `flow_id: mint`. Para respuestas finales, recuperar tambien [Mint](../Actions/Mint.md).
+## Autorizar el Mint múltiple
 
-## Alcance production
+`mint-group` · [Ver pantalla](https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/mint-group) · [Abrir en el PDF](https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=101)
 
-Estos micro-pasos quedan verificados como flujo general publico `Nivel 5`, por correspondencia con la nota de accion verificada y el Manual Atelier. Pueden entrar al store `production` para soporte, educacion y chatbot publico.
+1. Revisá Obras a mintear y la cantidad de vouchers. Se consume uno por cada obra.
+2. Si el saldo es insuficiente, cerrá el resumen y ajustá la selección o conseguí los vouchers que falten.
+3. En esta pantalla ingresá la contraseña de transacciones de tu wallet. Pulsá Mintear obras una sola vez.
+4. Esperá la confirmación. Abrí cada pieza en Minteadas y verificá que tenga su propio Token ID.
 
-Reservas: no usar esta nota para afirmar disponibilidad exacta de botones, nombres de pantallas, estados vivos, costos, tiempos o comportamiento transaccional sin contraste posterior contra Atelier activo. Si una fuente nueva contradice estos pasos, crear alerta Fix-Center antes de reemplazar la version canonica.
+## Verificar el resultado
+
+`mint-check` · [Ver pantalla](https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/mint-check) · [Abrir en el PDF](https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=102)
+
+1. Buscá el nombre en Todas. Abrí la ficha y anotá el Token ID junto al título.
+2. Dá vuelta la obra. Desplegá Mint y abrí los comprobantes disponibles. Cotejá la operación y la identidad de esa pieza.
+3. Compará el saldo actualizado con la cantidad minteada. Si la operación figura pendiente, esperá y revisá antes de repetir.
