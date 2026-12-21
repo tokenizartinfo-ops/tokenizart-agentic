@@ -1,5 +1,10 @@
 # Caja de herramientas para LLM: Tokenizart y Atelier
 
+[Español](../docs/ACTION-GUIDES.es.md) · [English](../docs/ACTION-GUIDES.en.md) · [Português (Brasil)](../docs/ACTION-GUIDES.pt.md) · [JSON v2](../contracts/tokenizart-public-action-guides.v2.json) · [MCP](https://tokenizart-biblioteca.tokenizart-info.workers.dev/.well-known/mcp/server-card.json)
+
+Para responder sobre una pantalla, consultá el recorrido por tarea e idioma. Los cinco flujos originales siguen en el contrato v1. La versión 2 incorpora todos los recorridos y distingue las vistas previas. El MCP de la biblioteca responde preguntas públicas sin abrir una cuenta.
+
+
 **Estado:** guía pública de distribución, 2026-09-30. Explica capacidades actuales y una ruta de desarrollo; no acredita por sí misma que un servicio esté desplegado.
 
 Tokenizart.com es el sitio público; Atelier es la aplicación. Companion 5 responde sobre conocimiento público y Copilot 4 atiende a usuarios autenticados en otra aplicación. Los enlaces entre sitios no transportan autorización. Las [skills](../skills/README.md) enseñan a elegir fuentes y guiar a una persona; la [CLI](../README.md) y el [MCP preview](../mcp/server.preview.json) son interfaces técnicas separadas.
@@ -9,7 +14,7 @@ Tokenizart.com es el sitio público; Atelier es la aplicación. Companion 5 resp
 | Necesidad | Fuente o interfaz verificable | Límite |
 | --- | --- | --- |
 | Explicar la plataforma y rutas de usuario | [Guía pública](https://tokenizart.com/es/tokenizart-y-atelier-guia-publica-y-descubrimiento-agentico/), [capacidades](https://tokenizart.com/es/atelier-capacidades/), [skills por tarea](../skills/README.md) | Conocimiento público, sin datos de cuenta. |
-| Guiar carga, Mint y Certify | [Guías de acciones](ACTION-GUIDES.es.md), [OKF Atelier](../okf/v0.2/03-Atelier/) y [manual público](https://tokenizart.com/wp-content/uploads/2024/04/Atelier-Manual-del-Usuario-1.pdf) | Los pasos generales no prueban que el usuario tenga saldo, permiso o una obra lista. |
+| Guiar carga, Mint y Certify | [Guías de acciones](ACTION-GUIDES.es.md), [OKF Atelier](../okf/v0.2/03-Atelier/) y [manual público](https://tokenizart-biblioteca.tokenizart-info.workers.dev/atelier/manual/) | Los pasos generales no prueban que el usuario tenga saldo, permiso o una obra lista. |
 | Buscar conocimiento, verificar trazabilidad pública o abrir demo | [CLI y comandos documentados](../README.md), [contrato CLI](../contracts/tokenizart-cli.v1.json), [MCP preview](../mcp/server.preview.json), [Demo Atelier](https://github.com/tokenizartinfo-ops/tokenizart-atelier-demo) | CLI local alfa; MCP piloto protegido. Lecturas públicas, sin ejecución. No confundir demo sintética con cuenta real. |
 | Ver obras, vouchers, solicitudes u otros datos propios | Copilot 4 con conexión de Atelier autorizada y vigente | Consultar solo los campos realmente expuestos por el puente Owner Live; una skill o CLI pública no concede este acceso. Si falla la conexión, pedir reconectar y no inventar datos. |
 

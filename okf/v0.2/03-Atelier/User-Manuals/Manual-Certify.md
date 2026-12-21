@@ -5,36 +5,73 @@ resource: "urn:tokenizart:knowledge:03-Atelier/User-Manuals/Manual-Certify"
 tags:
   - "tokenizart"
 status: stable
-generated: { by: tokenizart-hermes/0.1.0, at: 2026-06-14T00:00:00Z }
-verified: { by: process:tokenizart-curation, at: 2026-06-14T00:00:00Z }
+generated: { by: tokenizart-manual-export/2.0, at: 2026-12-21T00:00:00Z }
+verified: { by: process:tokenizart-curation, at: 2026-12-21T00:00:00Z }
 sources:
-  - id: tokenizart-canonical-note
-    resource: "tokenizart-brain/03-Atelier/User-Manuals/Manual-Certify.md"
+  - id: atelier-interactive
+    resource: "https://tokenizart-biblioteca.tokenizart-info.workers.dev/atelier/manual/#ch-certify"
     title: "Manual Certify"
     author: team:tokenizart
-    last_modified: 2026-06-14
-  - id: original-public-source
-    resource: "https://drive.google.com/file/d/1WbGdALF7bb84MlO1_dC3Mzj3wXv7DdOG/view?usp=drivesdk"
-    title: "Original public source"
-    last_modified: 2026-06-14
-source-sha256: 5c0f312b3d60191b3dacaa09d4307374dd5fc662d7116cd91a9f2b5197278cde
+    last_modified: 2026-12-21
+source-sha256: 9d384c66d2b7dab11c0c345110d362a2afa745731ca826ee73033a0340dbfaa2
 ---
 
-# Manual Certify
+# Certify de una obra
 
-## Recorrido disponible
+El titular solicita una certificación y el emisor documenta lo que puede respaldar. La exposición y la autoría se acreditan con evidencias diferentes. Para el COA del autor prepará un documento individual.
 
-- [Certify: informacion general, roles y alcance](../Actions/Certify.md)
-- [Certify: secuencia completa para owner y certificador](../Micro-Steps/Certify-Micro-Steps.md)
-- [Manual visual, pagina 84: concepto](https://tokenizart.com/wp-content/uploads/2024/04/Atelier-Manual-del-Usuario-1.pdf#page=84)
-- [Manual visual, pagina 85: solicitud](https://tokenizart.com/wp-content/uploads/2024/04/Atelier-Manual-del-Usuario-1.pdf#page=85)
-- [Manual visual, pagina 86: actores](https://tokenizart.com/wp-content/uploads/2024/04/Atelier-Manual-del-Usuario-1.pdf#page=86)
-- [Manual visual, pagina 87: pasos del solicitante](https://tokenizart.com/wp-content/uploads/2024/04/Atelier-Manual-del-Usuario-1.pdf#page=87)
-- [Manual visual, pagina 88: visualizacion y recepcion](https://tokenizart.com/wp-content/uploads/2024/04/Atelier-Manual-del-Usuario-1.pdf#page=88)
-- [Manual visual, pagina 89: pasos del certificador](https://tokenizart.com/wp-content/uploads/2024/04/Atelier-Manual-del-Usuario-1.pdf#page=89)
+[Español](https://tokenizart-biblioteca.tokenizart-info.workers.dev/atelier/manual/#ch-certify) · [English](https://tokenizart-biblioteca.tokenizart-info.workers.dev/en/atelier/manual/#ch-certify) · [Português (Brasil)](https://tokenizart-biblioteca.tokenizart-info.workers.dev/pt-br/atelier/manual/#ch-certify)
 
-## Alcance de verificacion
+## Pedir un certificado al artista
 
-Promovido a `verified` como fuente publica `Nivel 5` derivada del Manual Atelier. Apto para recuperar el flujo general en `production` cuando se cite junto con la nota de accion correspondiente.
+[Ver pantalla](https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/cert-request) · [Abrir en el PDF](https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=105)
 
-La validacion no convierte en canonicos los nombres exactos de botones, estados vivos, disponibilidad actual de pantallas ni detalles de UI que dependan de la plataforma Atelier activa. Esos puntos siguen sujetos a verificacion operativa antes de usarse como instruccion definitiva.
+1. Entrá en Obras → Propias. Elegí Minteadas y abrí la ficha de la obra.
+2. Compará la foto, el título y el Token ID con la pieza que querés documentar. Tocá Certificar.
+3. Abrí «Seleccione Certificador» y elegí al artista. Si sos quien creó la obra, elegí tu nombre.
+4. Si falta el contacto, tocá +, ingresá el correo de su cuenta y elegí Agregar Contacto. Esperá la confirmación.
+5. En Tipo de Certificación elegí COA, el certificado de autenticidad emitido por quien creó la obra.
+6. Tocá Enviar Solicitud. Revisá el nombre y el tipo en el resumen. Si coinciden, tocá Confirmar Solicitud y después Aceptar.
+
+## Seguir o retirar tu solicitud
+
+[Ver pantalla](https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/cert-sent) · [Abrir en el PDF](https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=107)
+
+1. Abrí Certificaciones → Solicitadas. En Pendientes, buscá por título de la obra.
+2. Comprobá el certificador y el tipo. Si el pedido es correcto, esperá su respuesta.
+3. Para retirar un pedido pendiente, tocá la X de su fila. Revisá la obra, quién lo pidió y quién iba a emitirlo.
+4. Elegí Eliminar y después Aceptar. Esperá el aviso de eliminación antes de crear otro pedido. Cancelar conserva la solicitud.
+5. Si la obra ya no figura en Pendientes, buscala en Realizadas o Rechazadas. Abrí el ícono de la fila para consultar la ficha.
+
+## Revisar un pedido recibido
+
+[Ver pantalla](https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/cert-receive) · [Abrir en el PDF](https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=109)
+
+1. Entrá en Certificaciones → Recibidas. La pantalla abre en Certificadas. Cambiá a Pendientes.
+2. Buscá la obra por título. Verificá quién es el titular y qué tipo de certificación pide.
+3. Tocá el escudo de esa fila. El botón Certificar de la parte superior abre otra pantalla.
+4. Abrí Obra para revisar la ficha y, si aparece, Certificaciones para consultar antecedentes. Volvé a Nueva Certificación.
+5. Si no podés respaldar el pedido, elegí Rechazar y Aceptar. Comprobá que figure en Rechazadas. Para decidir más tarde, cerrá la ficha.
+
+## Adjuntar las pruebas y firmar
+
+[Ver pantalla](https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/cert-issue) · [Abrir en el PDF](https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=111)
+
+1. En Nueva Certificación, escribí qué verificaste, en qué fecha y con qué fuentes. La descripción requiere al menos cuatro caracteres.
+2. Tocá el área de carga y adjuntá de uno a tres archivos de hasta 50 MB cada uno. El formulario admite PDF, PNG, JPG, GIF, SVG y WebP.
+3. Revisá los adjuntos y quitá cualquier dato que no puedas compartir. Si preparaste un PDF en el Estudio, seleccionalo en Descargas.
+4. En Resumen de la operación, comprobá que tengas al menos un voucher de certificación. Lo usa la cuenta que firma.
+5. En Autorizar esta operación, elegí Passkey del dispositivo si está habilitada. Si usás Contraseña de transacciones, ingresá la de tu wallet.
+6. Tocá Certificar, leé la pregunta y elegí Aceptar. Si elegiste Passkey, confirmá una sola vez cuando te lo pida el dispositivo.
+7. Mantené la ventana abierta. Cuando aparezca Certificación Exitosa, usá Ver comprobante para abrir la transacción.
+
+## Comprobar el registro o retomar un borrador
+
+[Ver pantalla](https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/cert-proof) · [Abrir en el PDF](https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=113)
+
+1. Como emisor, abrí Recibidas → Certificadas. Como titular, abrí Solicitadas → Realizadas. Buscá la obra y tocá el escudo.
+2. Si falta el comprobante y aparece Revisar confirmación, tocá ese botón. Esperá el resultado sobre la misma operación.
+3. Si aparece un borrador guardado, verificá que sea el tuyo. Para completarlo con el voucher reservado, ingresá tu contraseña de wallet y tocá Retomar Certify.
+4. En Certificaciones, identificá el registro por tipo y emisor. Usá el ícono de información para leer la descripción y el portapapeles para abrir los archivos disponibles.
+5. Desde la ficha de la obra, tocá Dar vuelta la obra. En Historia de la obra, desplegá el sello correspondiente.
+6. Compará Certificado en IPFS y Comprobante en blockchain con la pieza y la documentación que esperabas encontrar.

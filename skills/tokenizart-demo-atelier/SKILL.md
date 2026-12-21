@@ -1,6 +1,6 @@
 ---
 name: tokenizart-demo-atelier
-description: Use when a visitor or user wants to practise an Atelier workflow safely before using a real account or blockchain action.
+description: Use when a visitor needs help to a visitor or user wants to practise an Atelier workflow safely before using a real account or blockchain action.
 ---
 
 # Tokenizart Demo Atelier
@@ -17,6 +17,14 @@ Access: Nivel 5. Mode: read-only.
 
 The Demo never inherits identity, owner context, artwork data, voucher balances,
 wallet state or persistent memory from Atelier or Copilot.
+
+## Current guidance
+
+Choose the language before selecting a step. Open the matching manual link in the response. Keep account data and signatures in Atelier.
+
+- Exploring Atelier · [Español](https://tokenizart-biblioteca.tokenizart-info.workers.dev/atelier/manual/#ch-visit) · [English](https://tokenizart-biblioteca.tokenizart-info.workers.dev/en/atelier/manual/#ch-visit) · [Português (Brasil)](https://tokenizart-biblioteca.tokenizart-info.workers.dev/pt-br/atelier/manual/#ch-visit)
+
+[Read steps by task](https://tokenizart-biblioteca.tokenizart-info.workers.dev/agent-guides/index.json)
 
 Never execute Mint, Certify, transfers, voucher changes, privacy changes,
 NFC binding, uploads or wallet signing.

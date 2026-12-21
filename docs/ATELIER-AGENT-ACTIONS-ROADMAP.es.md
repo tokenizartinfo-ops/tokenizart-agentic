@@ -1,5 +1,10 @@
 # Roadmap: de orientación a tareas completas en Atelier
 
+[Español](../docs/ACTION-GUIDES.es.md) · [English](../docs/ACTION-GUIDES.en.md) · [Português (Brasil)](../docs/ACTION-GUIDES.pt.md) · [JSON v2](../contracts/tokenizart-public-action-guides.v2.json) · [MCP](https://tokenizart-biblioteca.tokenizart-info.workers.dev/.well-known/mcp/server-card.json)
+
+Para responder sobre una pantalla, consultá el recorrido por tarea e idioma. Los cinco flujos originales siguen en el contrato v1. La versión 2 incorpora todos los recorridos y distingue las vistas previas. El MCP de la biblioteca responde preguntas públicas sin abrir una cuenta.
+
+
 **Estado: plan, 2026-09-30.** Este documento no habilita funciones ni anuncia endpoints en producción. Las capacidades actuales y sus límites están en la [caja de herramientas](ATELIER-LLM-TOOLBOX.es.md) y en el [contrato de distribución](../contracts/agentic-public-distribution.v1.json).
 
 ## Objetivo

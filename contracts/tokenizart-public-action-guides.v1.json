@@ -1,11 +1,11 @@
 {
   "contract": "tokenizart.public_action_guides.v1",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "access_level": "Nivel 5",
   "status": "stable",
   "mode": "read_only",
   "default_locale": "es",
-  "manual_source": "https://tokenizart.com/wp-content/uploads/2024/04/Atelier-Manual-del-Usuario-1.pdf",
+  "manual_source": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf",
   "guides": [
     {
       "id": "atelier.artwork_load.public_guide.v1",
@@ -13,13 +13,40 @@
       "title": "Carga de obra",
       "human_guide": "docs/action-guides/CARGA-DE-OBRA.es.md",
       "agent_steps": "okf/v0.2/03-Atelier/Actions/Carga-de-Obra.md",
-      "preconditions": ["atelier_user", "artwork_title"],
+      "preconditions": [
+        "atelier_user",
+        "artwork_title"
+      ],
       "expected_result": "editable_artwork_preload",
       "visuals": [
-        {"page": 60, "label": "inicio", "source_url": "https://tokenizart.com/wp-content/uploads/2024/04/Atelier-Manual-del-Usuario-1.pdf#page=60"},
-        {"page": 61, "label": "datos_principales", "source_url": "https://tokenizart.com/wp-content/uploads/2024/04/Atelier-Manual-del-Usuario-1.pdf#page=61"},
-        {"page": 62, "label": "ficha_tecnica", "source_url": "https://tokenizart.com/wp-content/uploads/2024/04/Atelier-Manual-del-Usuario-1.pdf#page=62"},
-        {"page": 63, "label": "resultado_y_edicion", "source_url": "https://tokenizart.com/wp-content/uploads/2024/04/Atelier-Manual-del-Usuario-1.pdf#page=63"}
+        {
+          "page": 82,
+          "label": "inicio",
+          "source_url": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=82",
+          "guide_id": "load",
+          "manual": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/load"
+        },
+        {
+          "page": 84,
+          "label": "datos_principales",
+          "source_url": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=84",
+          "guide_id": "main",
+          "manual": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/main"
+        },
+        {
+          "page": 86,
+          "label": "ficha_tecnica",
+          "source_url": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=86",
+          "guide_id": "technical",
+          "manual": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/technical"
+        },
+        {
+          "page": 91,
+          "label": "resultado_y_edicion",
+          "source_url": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=91",
+          "guide_id": "edit",
+          "manual": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/edit"
+        }
       ]
     },
     {
@@ -28,12 +55,35 @@
       "title": "Mint",
       "human_guide": "okf/v0.2/03-Atelier/Actions/Mint.md",
       "agent_steps": "okf/v0.2/03-Atelier/Micro-Steps/Mint-Micro-Steps.md",
-      "preconditions": ["reviewed_artwork", "owner_role", "mint_voucher", "smart_wallet"],
+      "preconditions": [
+        "reviewed_artwork",
+        "owner_role",
+        "mint_voucher",
+        "smart_wallet"
+      ],
       "expected_result": "unique_digital_identity",
       "visuals": [
-        {"page": 68, "label": "concepto_e_inicio", "source_url": "https://tokenizart.com/wp-content/uploads/2024/04/Atelier-Manual-del-Usuario-1.pdf#page=68"},
-        {"page": 69, "label": "confirmacion_y_resultado", "source_url": "https://tokenizart.com/wp-content/uploads/2024/04/Atelier-Manual-del-Usuario-1.pdf#page=69"},
-        {"page": 70, "label": "mint_por_lote", "source_url": "https://tokenizart.com/wp-content/uploads/2024/04/Atelier-Manual-del-Usuario-1.pdf#page=70"}
+        {
+          "page": 95,
+          "label": "concepto_e_inicio",
+          "source_url": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=95",
+          "guide_id": "mint-single",
+          "manual": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/mint-single"
+        },
+        {
+          "page": 102,
+          "label": "confirmacion_y_resultado",
+          "source_url": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=102",
+          "guide_id": "mint-check",
+          "manual": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/mint-check"
+        },
+        {
+          "page": 101,
+          "label": "mint_por_lote",
+          "source_url": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=101",
+          "guide_id": "mint-group",
+          "manual": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/mint-group"
+        }
       ]
     },
     {
@@ -42,15 +92,56 @@
       "title": "Certify",
       "human_guide": "okf/v0.2/03-Atelier/Actions/Certify.md",
       "agent_steps": "okf/v0.2/03-Atelier/Micro-Steps/Certify-Micro-Steps.md",
-      "preconditions": ["minted_artwork", "owner_request", "certifier", "certify_voucher"],
+      "preconditions": [
+        "minted_artwork",
+        "owner_request",
+        "certifier",
+        "certify_voucher"
+      ],
       "expected_result": "evidence_linked_to_artwork_history",
       "visuals": [
-        {"page": 84, "label": "concepto", "source_url": "https://tokenizart.com/wp-content/uploads/2024/04/Atelier-Manual-del-Usuario-1.pdf#page=84"},
-        {"page": 85, "label": "solicitud", "source_url": "https://tokenizart.com/wp-content/uploads/2024/04/Atelier-Manual-del-Usuario-1.pdf#page=85"},
-        {"page": 86, "label": "actores", "source_url": "https://tokenizart.com/wp-content/uploads/2024/04/Atelier-Manual-del-Usuario-1.pdf#page=86"},
-        {"page": 87, "label": "pasos_solicitante", "source_url": "https://tokenizart.com/wp-content/uploads/2024/04/Atelier-Manual-del-Usuario-1.pdf#page=87"},
-        {"page": 88, "label": "visualizacion_y_recepcion", "source_url": "https://tokenizart.com/wp-content/uploads/2024/04/Atelier-Manual-del-Usuario-1.pdf#page=88"},
-        {"page": 89, "label": "pasos_certificador", "source_url": "https://tokenizart.com/wp-content/uploads/2024/04/Atelier-Manual-del-Usuario-1.pdf#page=89"}
+        {
+          "page": 105,
+          "label": "concepto",
+          "source_url": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=105",
+          "guide_id": "cert-request",
+          "manual": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/cert-request"
+        },
+        {
+          "page": 105,
+          "label": "solicitud",
+          "source_url": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=105",
+          "guide_id": "cert-request",
+          "manual": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/cert-request"
+        },
+        {
+          "page": 109,
+          "label": "actores",
+          "source_url": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=109",
+          "guide_id": "cert-receive",
+          "manual": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/cert-receive"
+        },
+        {
+          "page": 107,
+          "label": "pasos_solicitante",
+          "source_url": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=107",
+          "guide_id": "cert-sent",
+          "manual": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/cert-sent"
+        },
+        {
+          "page": 109,
+          "label": "visualizacion_y_recepcion",
+          "source_url": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=109",
+          "guide_id": "cert-receive",
+          "manual": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/cert-receive"
+        },
+        {
+          "page": 111,
+          "label": "pasos_certificador",
+          "source_url": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=111",
+          "guide_id": "cert-issue",
+          "manual": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/cert-issue"
+        }
       ]
     },
     {
@@ -59,13 +150,42 @@
       "title": "Vinculacion chip NFC",
       "human_guide": "okf/v0.2/03-Atelier/Actions/Vinculacion-Chip-NFC.md",
       "agent_steps": "okf/v0.2/03-Atelier/Micro-Steps/Vinculacion-Chip-NFC-Micro-Steps.md",
-      "preconditions": ["minted_artwork", "compatible_tag", "nfc_voucher", "authorized_certifier"],
+      "preconditions": [
+        "minted_artwork",
+        "compatible_tag",
+        "nfc_voucher",
+        "authorized_certifier"
+      ],
       "expected_result": "physical_digital_link_recorded",
       "visuals": [
-        {"page": 72, "label": "concepto", "source_url": "https://tokenizart.com/wp-content/uploads/2024/04/Atelier-Manual-del-Usuario-1.pdf#page=72"},
-        {"page": 74, "label": "solicitud", "source_url": "https://tokenizart.com/wp-content/uploads/2024/04/Atelier-Manual-del-Usuario-1.pdf#page=74"},
-        {"page": 77, "label": "app_movil", "source_url": "https://tokenizart.com/wp-content/uploads/2024/04/Atelier-Manual-del-Usuario-1.pdf#page=77"},
-        {"page": 82, "label": "estados_del_tag", "source_url": "https://tokenizart.com/wp-content/uploads/2024/04/Atelier-Manual-del-Usuario-1.pdf#page=82"}
+        {
+          "page": 153,
+          "label": "concepto",
+          "source_url": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=153",
+          "guide_id": "nfc-read",
+          "manual": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/nfc-read"
+        },
+        {
+          "page": 154,
+          "label": "solicitud",
+          "source_url": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=154",
+          "guide_id": "nfc-request",
+          "manual": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/nfc-request"
+        },
+        {
+          "page": 155,
+          "label": "app_movil",
+          "source_url": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=155",
+          "guide_id": "nfc-write",
+          "manual": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/nfc-write"
+        },
+        {
+          "page": 153,
+          "label": "estados_del_tag",
+          "source_url": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=153",
+          "guide_id": "nfc-read",
+          "manual": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/nfc-read"
+        }
       ]
     },
     {
@@ -74,13 +194,42 @@
       "title": "Transferencia de titularidad",
       "human_guide": "okf/v0.2/03-Atelier/Actions/Venta-y-Transferencia.md",
       "agent_steps": "okf/v0.2/03-Atelier/Micro-Steps/Venta-y-Transferencia-Micro-Steps.md",
-      "preconditions": ["minted_artwork", "owner_role", "recipient", "smart_wallet"],
+      "preconditions": [
+        "minted_artwork",
+        "owner_role",
+        "recipient",
+        "smart_wallet"
+      ],
       "expected_result": "ownership_transfer_recorded",
       "visuals": [
-        {"page": 91, "label": "concepto", "source_url": "https://tokenizart.com/wp-content/uploads/2024/04/Atelier-Manual-del-Usuario-1.pdf#page=91"},
-        {"page": 92, "label": "pasos", "source_url": "https://tokenizart.com/wp-content/uploads/2024/04/Atelier-Manual-del-Usuario-1.pdf#page=92"},
-        {"page": 93, "label": "visualizacion", "source_url": "https://tokenizart.com/wp-content/uploads/2024/04/Atelier-Manual-del-Usuario-1.pdf#page=93"},
-        {"page": 94, "label": "verificacion", "source_url": "https://tokenizart.com/wp-content/uploads/2024/04/Atelier-Manual-del-Usuario-1.pdf#page=94"}
+        {
+          "page": 200,
+          "label": "concepto",
+          "source_url": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=200",
+          "guide_id": "transfer-check",
+          "manual": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/transfer-check"
+        },
+        {
+          "page": 203,
+          "label": "pasos",
+          "source_url": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=203",
+          "guide_id": "transfer-recipient",
+          "manual": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/transfer-recipient"
+        },
+        {
+          "page": 111,
+          "label": "visualizacion",
+          "source_url": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=111",
+          "guide_id": "transfer-sign",
+          "manual": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/transfer-sign"
+        },
+        {
+          "page": 22,
+          "label": "verificacion",
+          "source_url": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=22",
+          "guide_id": "history",
+          "manual": "https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/history"
+        }
       ]
     }
   ],

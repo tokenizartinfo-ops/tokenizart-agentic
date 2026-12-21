@@ -1,5 +1,10 @@
 # Tokenizart Agentic
 
+[Español](docs/ACTION-GUIDES.es.md) · [English](docs/ACTION-GUIDES.en.md) · [Português (Brasil)](docs/ACTION-GUIDES.pt.md) · [JSON v2](contracts/tokenizart-public-action-guides.v2.json) · [MCP](https://tokenizart-biblioteca.tokenizart-info.workers.dev/.well-known/mcp/server-card.json)
+
+Start with the task in the user’s language. The public library covers 109 guides in 21 chapters. The hosted educational MCP is independent of the CLI preview below. A guide never grants account access or permission to act.
+
+
 Local alpha for Tokenizart's official contract-first CLI and future public
 Agent Skills package.
 
@@ -92,7 +97,7 @@ The versioned boundary is `contracts/tokenizart-cli.v1.json`.
 - [Commercial and white-label licensing](COMMERCIAL-LICENSING.md)
 - [Commercial integration policy contract](contracts/tokenizart-commercial-integration-policy.v1.json)
 - [Public Atelier action guides](docs/ACTION-GUIDES.es.md)
-- [Machine-readable action guide contract](contracts/tokenizart-public-action-guides.v1.json)
+- [Five original workflows · compatibility v1](contracts/tokenizart-public-action-guides.v1.json)
 - [Commercial onboarding scope form](docs/COMMERCIAL-ONBOARDING.es.md)
 - [Commercial onboarding intake schema](contracts/tokenizart-commercial-onboarding-intake.v1.schema.json)
 - [Data and asset rights](DATA-AND-ASSETS-POLICY.md)
