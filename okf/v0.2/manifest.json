@@ -1,5 +1,5 @@
 {
-  "bundle_sha256": "e65456547fd40a60f798c71f2004109d9cb36fe95e0c5c90cbf97e328caf7211",
+  "bundle_sha256": "7b8f2ce486d28deed57269fc7ab03bbf9c05725c62ce0ce08f4056f8d50cef7f",
   "files": [
     {
       "path": "index.md",
@@ -50,8 +50,8 @@
     },
     {
       "path": "03-Atelier/Micro-Steps/Venta-y-Transferencia-Micro-Steps.md",
-      "sha256": "793010b44558fb5384c864764eb68ce4f49f651ea6311edbcaf77ea9e17fa31f",
-      "source_sha256": "0eb3b48d5cfd0affcd2a24132f61d9a50d6178b50c1ceb7e6f367874893ee440",
+      "sha256": "ad5572e983396b8cba8a35f63ecedb7acd92161dc08f4a1d19e9100abb305e29",
+      "source_sha256": "649bd30fa3d286b3a76028fe27ff2bcd9f174cdb151f36ae0f5a7d4628a30d0f",
       "type": "concept"
     },
     {
@@ -86,8 +86,8 @@
     },
     {
       "path": "03-Atelier/User-Manuals/Manual-Transfer.md",
-      "sha256": "3f5a8f1bfb29f2a45686dc9c573652ab43493f2ec665b410091baf4583e3c5d6",
-      "source_sha256": "7ed1bc12497623f397584c7772c3f53bcdaa4b166235d78d949e84e74b99db30",
+      "sha256": "0bcc63ad6e9490a96c3b96a687eeb898fbccb8fb0d1732fc785fd385eb24f586",
+      "source_sha256": "00a48e1d772f98d8db8ffda345a719e1b6ef46ca6755cf407f8fe7c7348fdb29",
       "type": "concept"
     },
     {
@@ -225,8 +225,8 @@
     {
       "path": "03-Atelier/Micro-Steps/Atelier-wallet.md",
       "type": "concept",
-      "source_sha256": "f4063de9b8dc74f78ea5bed6d0f83e75a1428da3e1a2ba834c7f7ee09c12e06a",
-      "sha256": "d0e92b9771c7ae10c85fd6b96e94815172d04b5ea127621ffa275700541a698b"
+      "source_sha256": "688f915425d778cd6a77e793b09b99c5d470e44e345b109b5f1661731f39f096",
+      "sha256": "744fe1925a145706e83431d7a9cc91a30fe7d7fd8cc1474e8a587896dade29ff"
     }
   ],
   "generator": "tokenizart-hermes/0.1.0 + tokenizart-manual-export/2.0",

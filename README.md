@@ -1,9 +1,19 @@
 # Tokenizart Agentic
 
-[Español](docs/ACTION-GUIDES.es.md) · [English](docs/ACTION-GUIDES.en.md) · [Português (Brasil)](docs/ACTION-GUIDES.pt.md) · [JSON v2](contracts/tokenizart-public-action-guides.v2.json) · [MCP](https://tokenizart-biblioteca.tokenizart-info.workers.dev/.well-known/mcp/server-card.json)
+[Español](docs/ACTION-GUIDES.es.md) · [English](docs/ACTION-GUIDES.en.md) · [Português (Brasil)](docs/ACTION-GUIDES.pt.md) · [JSON v2](contracts/tokenizart-public-action-guides.v2.json) · [MCP](https://www.tokenizart.com/.well-known/mcp/server-card.json)
 
-Start with the task in the user’s language. The public library covers 109 guides in 21 chapters. The hosted educational MCP is independent of the CLI preview below. A guide never grants account access or permission to act.
+Start with the task in the user’s language. The public library contains 109 tasks in 17 workflow chapters and four additional introductions. The hosted educational MCP is independent of the CLI preview below. A guide never grants account access or permission to act.
 
+
+## Find a task
+
+Use the [task index](https://www.tokenizart.com/agent-guides/index.json) to resolve an intent. Keep its ID when switching languages. The [skill directory](contracts/skill-directory.v1.json) assigns one primary guide per task. The [routing contract](contracts/task-routing.v1.json) records localized PDF destinations and authority limits. Both technical contracts use English. The [manual](https://www.tokenizart.com/agent-guides/manual.json) includes Spanish, English and Brazilian Portuguese.
+
+For example, ask the [educational MCP](https://www.tokenizart.com/.well-known/mcp/server-card.json) which tools it offers with tools/list. If available, use find_atelier_guide and then read_atelier_manual with task nfc-read, language en and screen 1. For Android, start with the [device guide](https://www.tokenizart.com/en/app-nfc/). Scanning a tag and requesting an association are different tasks. In Gallery, the page number and the blockchain Token ID are distinct identifiers.
+
+The hosted education service, the simulation and the protected CLI preview have separate scopes. None of the public guides can inspect a private account, upload a record, grant a voucher or sign a transaction. Always let the person check the outcome of a pending action in Atelier before retrying.
+
+## Local clients
 
 Local alpha for Tokenizart's official contract-first CLI and future public
 Agent Skills package.

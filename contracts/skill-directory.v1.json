@@ -1,0 +1,240 @@
+{
+  "schema": "tokenizart.skill_directory.v1",
+  "version": "1.0.0",
+  "technicalLanguage": "en",
+  "authority": "public_guidance_only",
+  "entrypoint": "https://www.tokenizart.com/agent-guides/index.json",
+  "readOnly": true,
+  "sharedByAtelier": [
+    "tokenizart-public-knowledge",
+    "tokenizart-gallery-traceability",
+    "tokenizart-atelier-account-wallet",
+    "tokenizart-atelier-artwork-preparation",
+    "tokenizart-atelier-vouchers",
+    "tokenizart-atelier-mint",
+    "tokenizart-atelier-certify",
+    "tokenizart-atelier-transfer",
+    "tokenizart-atelier-visibility"
+  ],
+  "skills": {
+    "tokenizart-atelier-user-guide": {
+      "tasks": [
+        "entrance",
+        "context",
+        "tools",
+        "menu",
+        "mobile",
+        "own",
+        "contacts",
+        "help-companion",
+        "help-copilot",
+        "help-connect",
+        "help-revoke",
+        "help-voice",
+        "help-agents",
+        "help-support"
+      ],
+      "mode": "guidance"
+    },
+    "tokenizart-atelier-account-wallet": {
+      "tasks": [
+        "account-sign-in",
+        "account-register",
+        "account-activate",
+        "account-google-link",
+        "account-google-sign-in",
+        "account-google-register",
+        "apple",
+        "account-reset",
+        "account-password",
+        "account-profile",
+        "account-appearance",
+        "account-sign-out",
+        "account-delete",
+        "wallet-create",
+        "wallet-credentials"
+      ],
+      "mode": "guidance"
+    },
+    "tokenizart-atelier-artwork-preparation": {
+      "tasks": [
+        "load",
+        "main",
+        "technical",
+        "sheet",
+        "edit",
+        "remove"
+      ],
+      "mode": "guidance"
+    },
+    "tokenizart-atelier-mint": {
+      "tasks": [
+        "mint-single",
+        "mint-list",
+        "mint-group",
+        "mint-check"
+      ],
+      "mode": "guidance"
+    },
+    "tokenizart-atelier-certify": {
+      "tasks": [
+        "cert-request",
+        "cert-sent",
+        "cert-receive",
+        "cert-issue",
+        "cert-proof"
+      ],
+      "mode": "guidance"
+    },
+    "tokenizart-atelier-batch-exhibition": {
+      "tasks": [
+        "batch-request",
+        "batch-sent",
+        "batch-self",
+        "batch-review",
+        "batch-files",
+        "batch-sign",
+        "batch-proof",
+        "batch-status"
+      ],
+      "mode": "guidance"
+    },
+    "tokenizart-atelier-certificate-studio": {
+      "tasks": [
+        "studio-open",
+        "studio-data",
+        "studio-design",
+        "studio-export",
+        "studio-batch"
+      ],
+      "mode": "guidance"
+    },
+    "tokenizart-atelier-curate-3d": {
+      "tasks": [
+        "collections",
+        "col-edit",
+        "col-design",
+        "col-order",
+        "col-save",
+        "col-room",
+        "col-zoom",
+        "col-share",
+        "col-confirm"
+      ],
+      "mode": "guidance"
+    },
+    "tokenizart-atelier-device-signing": {
+      "tasks": [
+        "wallet-passkey",
+        "wallet-device",
+        "wallet-replace",
+        "wallet-code",
+        "wallet-sign",
+        "wallet-help"
+      ],
+      "mode": "guidance"
+    },
+    "tokenizart-atelier-escrow-agreement": {
+      "tasks": [
+        "escrow-demo",
+        "escrow-draft",
+        "escrow-document",
+        "escrow-invitation",
+        "escrow-review",
+        "escrow-register",
+        "escrow-deposit",
+        "escrow-certify",
+        "escrow-release",
+        "escrow-receipts",
+        "escrow-pending"
+      ],
+      "mode": "guidance"
+    },
+    "tokenizart-atelier-evidence-layers": {
+      "tasks": [
+        "history",
+        "evidence",
+        "ipfs"
+      ],
+      "mode": "guidance"
+    },
+    "tokenizart-atelier-museum-inventory": {
+      "tasks": [
+        "manage-add",
+        "manage-upload",
+        "manage-edit",
+        "manage-remove"
+      ],
+      "mode": "guidance"
+    },
+    "tokenizart-atelier-nfc": {
+      "tasks": [
+        "nfc-request",
+        "nfc-tagged",
+        "nfc-issue"
+      ],
+      "mode": "guidance"
+    },
+    "tokenizart-atelier-nfc-mobile": {
+      "tasks": [
+        "nfc-read",
+        "nfc-write"
+      ],
+      "mode": "guidance"
+    },
+    "tokenizart-atelier-patronage": {
+      "tasks": [],
+      "topic": "patronage",
+      "mode": "guidance"
+    },
+    "tokenizart-atelier-share-export": {
+      "tasks": [
+        "share",
+        "share-pdf"
+      ],
+      "mode": "guidance"
+    },
+    "tokenizart-atelier-transfer": {
+      "tasks": [
+        "transfer-check",
+        "transfer-recipient",
+        "transfer-sign"
+      ],
+      "mode": "guidance"
+    },
+    "tokenizart-atelier-visibility": {
+      "tasks": [
+        "visibility",
+        "partial",
+        "private"
+      ],
+      "mode": "guidance"
+    },
+    "tokenizart-atelier-vouchers": {
+      "tasks": [
+        "vouchers-balance",
+        "vouchers-use",
+        "vouchers-reservation"
+      ],
+      "mode": "guidance"
+    },
+    "tokenizart-demo-atelier": {
+      "tasks": [
+        "demo"
+      ],
+      "mode": "simulation"
+    },
+    "tokenizart-gallery-traceability": {
+      "tasks": [
+        "gallery",
+        "art"
+      ],
+      "mode": "guidance"
+    },
+    "tokenizart-public-knowledge": {
+      "tasks": [],
+      "topic": "purpose",
+      "mode": "guidance"
+    }
+  }
+}

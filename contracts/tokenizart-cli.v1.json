@@ -39,6 +39,7 @@
     {
       "name": "demo.open",
       "mcp_tool": null,
+      "flow_aliases": {"overview": "action_overview", "transfer": "transferencia"},
       "mode": "allowlisted_url_only"
     }
   ],

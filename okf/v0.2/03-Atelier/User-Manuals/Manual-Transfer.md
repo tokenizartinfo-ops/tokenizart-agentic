@@ -5,15 +5,15 @@ resource: "urn:tokenizart:knowledge:03-Atelier/User-Manuals/Manual-Transfer"
 tags:
   - "tokenizart"
 status: stable
-generated: { by: tokenizart-manual-export/2.0, at: 2026-12-21T00:00:00Z }
-verified: { by: process:tokenizart-curation, at: 2026-12-21T00:00:00Z }
+generated: { by: tokenizart-manual-export/2.0, at: 2026-12-28T00:00:00Z }
+verified: { by: process:tokenizart-curation, at: 2026-12-28T00:00:00Z }
 sources:
   - id: atelier-interactive
     resource: "https://tokenizart-biblioteca.tokenizart-info.workers.dev/atelier/manual/#ch-transfer"
     title: "Manual Transfer"
     author: team:tokenizart
-    last_modified: 2026-12-21
-source-sha256: 7ed1bc12497623f397584c7772c3f53bcdaa4b166235d78d949e84e74b99db30
+    last_modified: 2026-12-28
+source-sha256: 00a48e1d772f98d8db8ffda345a719e1b6ef46ca6755cf407f8fe7c7348fdb29
 ---
 
 # Transferir una obra
@@ -44,7 +44,7 @@ Verificá el Token ID, la red y el destinatario en el resumen. Una transferencia
 
 ## Autorizá y comprobá la transferencia
 
-[Ver pantalla](https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/transfer-sign) · [Abrir en el PDF](https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=111)
+[Ver pantalla](https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/transfer-sign) · [Abrir en el PDF](https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=204)
 
 1. En Autorizar esta operación, elegí Passkey del dispositivo si está disponible. También podés elegir Contraseña de transacciones e ingresar la clave de la wallet.
 2. Pulsá Confirmar Transacción y leé el aviso. Si ingresaste una dirección manualmente, verás una advertencia de envío fuera de Tokenizart.
