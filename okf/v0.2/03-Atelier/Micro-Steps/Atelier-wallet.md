@@ -5,15 +5,15 @@ resource: "urn:tokenizart:knowledge:03-Atelier/Micro-Steps/Atelier-wallet"
 tags:
   - "tokenizart"
 status: stable
-generated: { by: tokenizart-manual-export/2.0, at: 2026-12-21T00:00:00Z }
-verified: { by: process:tokenizart-curation, at: 2026-12-21T00:00:00Z }
+generated: { by: tokenizart-manual-export/2.0, at: 2026-12-28T00:00:00Z }
+verified: { by: process:tokenizart-curation, at: 2026-12-28T00:00:00Z }
 sources:
   - id: atelier-interactive
     resource: "https://tokenizart-biblioteca.tokenizart-info.workers.dev/atelier/manual/#ch-wallet"
     title: "Wallet, Passkey y recuperación"
     author: team:tokenizart
-    last_modified: 2026-12-21
-source-sha256: f4063de9b8dc74f78ea5bed6d0f83e75a1428da3e1a2ba834c7f7ee09c12e06a
+    last_modified: 2026-12-28
+source-sha256: 688f915425d778cd6a77e793b09b99c5d470e44e345b109b5f1661731f39f096
 ---
 
 # Wallet, Passkey y recuperación
@@ -46,7 +46,7 @@ La contraseña de acceso abre la cuenta. La contraseña de transacciones y la Pa
 
 ## Configurar la primera Passkey
 
-`wallet-passkey` · [Ver pantalla](https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/wallet-passkey) · [Abrir en el PDF](https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=47)
+`wallet-passkey` · [Ver pantalla](https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Manual-Atelier.html#es/wallet-passkey) · [Abrir en el PDF](https://tokenizart-biblioteca.tokenizart-info.workers.dev/aula-media/Atelier-NFC-21/Entrega/Atelier-ES.pdf#page=62)
 
 1. En administración, tocá tu avatar y elegí «Passkey y recuperación de wallet». En el celular, abrí «Menú» primero.
 2. En «Configurá tu passkey», ingresá la contraseña de la wallet si se solicita. Si acabás de crearla, podés iniciar desde esa pantalla.

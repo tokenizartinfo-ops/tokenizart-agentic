@@ -180,9 +180,11 @@ function formatError(parsed, error, message = "") {
 }
 
 function demoUrl(profile, options = {}) {
-  const allowedFlows = new Set(["overview", "onboarding", "account_wallet", "carga_obra", "mint", "certify", "chip", "vouchers", "privacy", "transfer"]);
+  const aliases = new Map([["overview", "action_overview"], ["transfer", "transferencia"]]);
+  const allowedFlows = new Set(["action_overview", "onboarding", "account_wallet", "carga_obra", "mint", "certify", "chip", "vouchers", "privacy", "transferencia"]);
   const allowedLanguages = new Set(["es", "en", "pt"]);
-  const flow = options.flow || "overview";
+  const requested = options.flow || "overview";
+  const flow = aliases.get(requested) ?? requested;
   const lang = options.lang || "es";
   const scenario = options.scenario || "first-artwork";
   const step = options.step || "";
